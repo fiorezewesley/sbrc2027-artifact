@@ -1,0 +1,15 @@
+{
+  "run_id": "abe_bin_r1_k4_u0_20261221_051022",
+  "mode": "abe_bin",
+  "rate": 1.0,
+  "subs": 4,
+  "unauth": 0,
+  "duration_s": 20.0,
+  "epoch_s": 10.0,
+  "qos": 1,
+  "n_sent": 20,
+  "plaintext_bytes": 130,
+  "pipe_rtt_ms": 0.0615,
+  "producer_span_s": 19.017,
+  "policy": "attr1 or attr2"
+}

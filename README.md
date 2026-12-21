@@ -147,8 +147,9 @@ python analysis/analyze_e2e.py e2e/results_rerun analysis/out_rerun
 
 Readings are generated with the format and size (~125 B) of the ESP32/DHT22 sensor of the
 prototype, because the sensor publishes only one reading every 5 s. The per-run folders of
-the paper's E6 run (one CSV per publisher and subscriber) are published in the release
-archive; `summary_e2e.csv` holds the per-configuration results used by the analysis.
+the paper's E6 run (`e2e/results/<run>/`: one CSV per publisher and subscriber, with the
+message timestamps) are included; `summary_e2e.csv` holds the per-configuration results
+used by the analysis.
 
 ## Notes
 

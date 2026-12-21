@@ -1,0 +1,15 @@
+{
+  "run_id": "abe_b64_r1_k8_u0_20261221_052026",
+  "mode": "abe_b64",
+  "rate": 1.0,
+  "subs": 8,
+  "unauth": 0,
+  "duration_s": 20.0,
+  "epoch_s": 10.0,
+  "qos": 1,
+  "n_sent": 20,
+  "plaintext_bytes": 130,
+  "pipe_rtt_ms": 0.0617,
+  "producer_span_s": 19.015,
+  "policy": "attr1 or attr2"
+}

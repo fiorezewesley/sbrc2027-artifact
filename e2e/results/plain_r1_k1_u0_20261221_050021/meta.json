@@ -1,0 +1,15 @@
+{
+  "run_id": "plain_r1_k1_u0_20261221_050021",
+  "mode": "plain",
+  "rate": 1.0,
+  "subs": 1,
+  "unauth": 0,
+  "duration_s": 20.0,
+  "epoch_s": 10.0,
+  "qos": 1,
+  "n_sent": 20,
+  "plaintext_bytes": 130,
+  "pipe_rtt_ms": 0.0,
+  "producer_span_s": 19.002,
+  "policy": "attr1 or attr2"
+}
