@@ -152,6 +152,11 @@ archive; `summary_e2e.csv` holds the per-configuration results used by the analy
 
 ## Notes
 
+- Timing depends on the processor's power state. On the testbed (i7-1255U, with performance and
+  efficiency cores) the same container measured 13/22 ms and 16/36 ms (encrypt/decrypt, E6 quick
+  test) at different times of the same day. Run timing experiments on AC power with no other load
+  (e.g. `powerprofilesctl set performance`). Sizes, delivery counts and authorization outcomes
+  do not depend on it.
 - Raw logs are kept as produced on the testbed, so they contain its original paths and
   container name (`openabe-lab-split-test`).
 - `consortium/setup_qbft.sh` generates fresh test accounts and validator keys on every run

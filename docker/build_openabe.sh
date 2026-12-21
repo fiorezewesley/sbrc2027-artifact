@@ -30,9 +30,9 @@ git checkout -q "$OPENABE_COMMIT"
 mkdir -p bin && ln -sf "$(command -v bison)" bin/bison   # as deps/install_pkgs.sh does
 # shellcheck disable=SC1091
 set +u; . ./env; set -u
-# in order: a parallel top-level build compiles src/ before RELIC and cli/ before libopenabe
+# deps in parallel; src/, cli/ and examples/ in order (their makefiles race under -j)
 make -j"$(nproc)" deps
-make -j"$(nproc)" src
+make src    # sequential: bison must generate zparser.tab.hh before zscanner.o
 make cli
 make examples
 echo "[openabe] built $(git rev-parse HEAD) in $ZROOT"
