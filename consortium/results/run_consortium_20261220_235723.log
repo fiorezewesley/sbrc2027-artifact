@@ -1,0 +1,5 @@
+[info] delays: 0 50 ms | reps: 30 | settle: 15s
+================================================================ delay 0 ms
+[netem] cleared
+[netem] avg RTT manufacturer->vendor validator: 0.116 ms
+[netem] avg RTT manufacturer->host (RPC path):   0.116 ms

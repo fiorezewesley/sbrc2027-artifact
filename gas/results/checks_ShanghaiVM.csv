@@ -1,0 +1,22 @@
+test,expected,observed,pass
+V3: an arbitrary account can request access on behalf of consumer_001,True,True,True
+V3: an arbitrary account can record consumption for consumer_001,True,True,True
+V3: only the owner can grant keys,True,True,True
+V4: KeyGranted event delivers encUSK and commitment to the subscriber,True,True,True
+V4: commitment stored on-chain matches,"b'>\xb7\xd6\xccR\xf5\xb1\xab\xe4M\x07\xd4\xad%;)FU3\xceu,\x86^\x87\x92\xca.\xf6\xf0\x1d\xdc'","b'>\xb7\xd6\xccR\xf5\xb1\xab\xe4M\x07\xd4\xad%;)FU3\xceu,\x86^\x87\x92\xca.\xf6\xf0\x1d\xdc'",True
+V4 rejects: registerOrganization by non-admin,True,True,True
+V4 rejects: registerDevice for another org,True,True,True
+V4 rejects: registerSubscriber for another org,True,True,True
+V4 rejects: setSubscriberAttributes by non-AA,True,True,True
+V4 rejects: registerTopic overwrite by non-owner org,True,True,True
+V4 rejects: requestAccess on behalf of another subscriber,True,True,True
+V4 rejects: requestAccess by subscriber of another org with its own id,True,True,True
+V4 rejects: grantKey by non-AA,True,True,True
+V4 rejects: grantKey twice,True,True,True
+V4 rejects: recordConsumption by another account,True,True,True
+V4 rejects: recordMessage by non-owner org,True,True,True
+V4 rejects: recordEpochRoot twice for the same epoch,True,True,True
+V4 rejects: revokeAccess by unrelated org,True,True,True
+V4: request status after revocation = Revoked(3),3,3,True
+V4 rejects: recordConsumption after revocation,True,True,True
+V4 rejects: grantKey after revocation,True,True,True

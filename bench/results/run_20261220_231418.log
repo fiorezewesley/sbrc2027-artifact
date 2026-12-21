@@ -1,0 +1,14 @@
+[info] container=openabe-lab-split-test reps=50 warmup=5 ts=20261220_231418
+[info] host: Linux 7.0.0-42-generic x86_64 | 
+[info] container: 12
+[info] container: 7.0.0-42-generic
+[build] copying cpabe_bench.cpp into the container
+[build] reusing the exact compile/link commands of cpabe_split
+g++ -std=c++11  -pthread -Wall -g -O2 -DSSL_LIB_INIT -I/deps/root/include -I/root/include "-I/usr/local/include"   -c -o cpabe_split.o cpabe_split.cpp
+g++ -o cpabe_split -std=c++11  -pthread -Wall -g -O2 -DSSL_LIB_INIT -I/deps/root/include -I/root/include "-I/usr/local/include" -L/deps/root/lib -L/root/lib "-L/usr/local/lib" cpabe_split.cpp -lcrypto -lrelic -lrelic_ec -lopenabe
+mesg: ttyname failed: Inappropriate ioctl for device
++ g++ -std=c++11 -pthread -Wall -g -O2 -DSSL_LIB_INIT -I/deps/root/include -I/root/include -I/usr/local/include -c -o cpabe_bench.o cpabe_bench.cpp
+cpabe_bench.cpp:35:10: fatal error: openabe/openabe.h: No such file or directory
+ #include <openabe/openabe.h>
+          ^~~~~~~~~~~~~~~~~~~
+compilation terminated.

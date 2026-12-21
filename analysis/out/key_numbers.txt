@@ -1,0 +1,33 @@
+size[b64] = 701.1 + 1.3335*S  (R2=1.00000)
+size[bin] = 524.9 + 1.0001*S  (R2=1.00000)
+size[hybrid] = 38.4 + 1.0000*S  (R2=1.00000)
+ct_size[b64,and] = 666.7 + 184.78*n  (R2=0.99999)
+time_encrypt[b64,and] = 3.289 + 2.186*n ms  (R2=0.9998)
+time_decrypt[b64,and] = 14.495 + 4.044*n ms  (R2=0.9997)
+ct_size[b64,or] = 668.6 + 183.39*n  (R2=0.99999)
+time_encrypt[b64,or] = 2.807 + 2.159*n ms  (R2=0.9996)
+time_decrypt[b64,or] = 15.489 + 2.386*n ms  (R2=0.9989)
+ct_size[bin,and] = 499.3 + 138.56*n  (R2=0.99999)
+time_encrypt[bin,and] = 2.801 + 2.060*n ms  (R2=0.9998)
+time_decrypt[bin,and] = 13.125 + 3.799*n ms  (R2=0.9997)
+ct_size[bin,or] = 500.3 + 137.56*n  (R2=0.99999)
+time_encrypt[bin,or] = 2.001 + 2.207*n ms  (R2=0.9962)
+time_decrypt[bin,or] = 14.267 + 2.453*n ms  (R2=0.9951)
+keygen = 3.569 + 0.471*n ms  (R2=0.9906)
+usk_size = 182.2 + 55.73*n bytes  (R2=0.99997)
+layers[encrypt] in_process=7.888 ms, process=18.77 ms, docker_exec=74.97 ms -> crypto share=10.5%, process start-up=14.5%, docker exec=75.0%
+layers[decrypt] in_process=22.037 ms, process=32.01 ms, docker_exec=89.72 ms -> crypto share=24.6%, process start-up=11.1%, docker exec=64.3%
+S=   24 b64   : out=    732 B (+ 2950.0%), enc=7.888 ms, max rate ~127 msg/s per core
+S=   24 bin   : out=    548 B (+ 2183.3%), enc=8.431 ms, max rate ~119 msg/s per core
+S=   24 hybrid: out=     62 B (+  158.3%), enc=0.003 ms, max rate ~371,325 msg/s per core
+S=  123 b64   : out=    864 B (+  602.4%), enc=7.533 ms, max rate ~133 msg/s per core
+S=  123 bin   : out=    647 B (+  426.0%), enc=9.101 ms, max rate ~110 msg/s per core
+S=  123 hybrid: out=    161 B (+   30.9%), enc=0.004 ms, max rate ~271,860 msg/s per core
+S=  256 b64   : out=   1044 B (+  307.8%), enc=8.215 ms, max rate ~122 msg/s per core
+S=  256 bin   : out=    782 B (+  205.5%), enc=8.378 ms, max rate ~119 msg/s per core
+S=  256 hybrid: out=    295 B (+   15.2%), enc=0.005 ms, max rate ~197,467 msg/s per core
+S= 4096 b64   : out=   6164 B (+   50.5%), enc=7.794 ms, max rate ~128 msg/s per core
+S= 4096 bin   : out=   4622 B (+   12.8%), enc=7.794 ms, max rate ~128 msg/s per core
+S= 4096 hybrid: out=   4135 B (+    1.0%), enc=0.045 ms, max rate ~22,390 msg/s per core
+hybrid kem_decrypt: 21.879 ms, 556 B (once per epoch)
+hybrid kem_encrypt: 7.921 ms, 556 B (once per epoch)

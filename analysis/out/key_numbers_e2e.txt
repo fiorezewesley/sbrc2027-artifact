@@ -1,0 +1,77 @@
+k=1 rate=    1/s abe_b64 : delivered 20/20, wire   1239 B, enc  12.690 ms, dec 21.2595 ms, latency p50     34.94 p95     39.91 p99     40.12 ms, max queue 0
+k=1 rate=    1/s abe_bin : delivered 20/20, wire    654 B, enc  12.826 ms, dec 19.6375 ms, latency p50     33.26 p95     36.70 p99     41.26 ms, max queue 0
+k=1 rate=    1/s hybrid  : delivered 20/20, wire    164 B, enc   0.058 ms, dec 0.0491 ms, latency p50      2.36 p95     31.02 p99     35.88 ms, max queue 0
+k=1 rate=    1/s plain   : delivered 20/20, wire    130 B, enc   0.002 ms, dec 0.0018 ms, latency p50      0.88 p95      2.34 p99      2.79 ms, max queue 0
+k=1 rate=   10/s abe_b64 : delivered 200/200, wire   1241 B, enc  12.726 ms, dec 21.3149 ms, latency p50     34.79 p95     41.16 p99     44.92 ms, max queue 0
+k=1 rate=   10/s abe_bin : delivered 200/200, wire    656 B, enc  13.016 ms, dec 21.5549 ms, latency p50     35.24 p95     41.63 p99     45.17 ms, max queue 0
+k=1 rate=   10/s hybrid  : delivered 200/200, wire    164 B, enc   0.050 ms, dec 0.0408 ms, latency p50      1.39 p95      2.06 p99      2.51 ms, max queue 0
+k=1 rate=   10/s plain   : delivered 200/200, wire    131 B, enc   0.002 ms, dec 0.0033 ms, latency p50      1.94 p95      2.82 p99      3.05 ms, max queue 0
+k=1 rate=   25/s abe_b64 : delivered 500/500, wire   1241 B, enc   9.142 ms, dec 20.5168 ms, latency p50     30.25 p95     34.91 p99     37.44 ms, max queue 0
+k=1 rate=   25/s abe_bin : delivered 500/500, wire    656 B, enc   8.529 ms, dec 20.4367 ms, latency p50     29.62 p95     33.80 p99     35.50 ms, max queue 0
+k=1 rate=   25/s hybrid  : delivered 500/500, wire    165 B, enc   0.058 ms, dec 0.0499 ms, latency p50      1.44 p95      2.73 p99      3.17 ms, max queue 1
+k=1 rate=   25/s plain   : delivered 500/500, wire    132 B, enc   0.002 ms, dec 0.0028 ms, latency p50      1.37 p95      2.31 p99      2.60 ms, max queue 0
+k=1 rate=   50/s abe_b64 : delivered 1000/1000, wire   1241 B, enc   8.608 ms, dec 19.8735 ms, latency p50    149.41 p95    365.53 p99    389.27 ms, max queue 18
+k=1 rate=   50/s abe_bin : delivered 1000/1000, wire    656 B, enc  11.180 ms, dec 24.9886 ms, latency p50   2297.65 p95   4909.54 p99   5047.75 ms, max queue 205
+k=1 rate=   50/s hybrid  : delivered 1000/1000, wire    165 B, enc   0.065 ms, dec 0.0518 ms, latency p50      2.31 p95      2.95 p99      3.18 ms, max queue 1
+k=1 rate=   50/s plain   : delivered 1000/1000, wire    132 B, enc   0.002 ms, dec 0.0031 ms, latency p50      1.49 p95      2.61 p99      2.89 ms, max queue 0
+k=1 rate=  100/s abe_b64 : delivered 2000/2000, wire   1241 B, enc  10.798 ms, dec 24.7468 ms, latency p50  15702.20 p95  28351.91 p99  29376.73 ms, max queue 1117
+k=1 rate=  100/s abe_bin : delivered 2000/2000, wire    656 B, enc  11.164 ms, dec 23.7717 ms, latency p50  15093.47 p95  26432.83 p99  27401.22 ms, max queue 1101
+k=1 rate=  100/s hybrid  : delivered 2000/2000, wire    165 B, enc   0.070 ms, dec 0.0487 ms, latency p50      2.17 p95      2.59 p99      2.71 ms, max queue 3
+k=1 rate=  100/s plain   : delivered 2000/2000, wire    132 B, enc   0.002 ms, dec 0.003 ms, latency p50      1.66 p95      2.36 p99      2.53 ms, max queue 0
+k=4 rate=    1/s abe_b64 : delivered 80/80, wire   1239 B, enc  12.803 ms, dec 23.6315 ms, latency p50     38.26 p95     43.91 p99     44.60 ms, max queue 0
+k=4 rate=    1/s abe_bin : delivered 80/80, wire    654 B, enc  13.096 ms, dec 23.1749 ms, latency p50     37.64 p95     43.49 p99     45.09 ms, max queue 0
+k=4 rate=    1/s hybrid  : delivered 80/80, wire    164 B, enc   0.043 ms, dec 0.0302 ms, latency p50      0.97 p95     34.22 p99     44.58 ms, max queue 0
+k=4 rate=    1/s plain   : delivered 80/80, wire    130 B, enc   0.002 ms, dec 0.0042 ms, latency p50      2.15 p95      2.72 p99      2.95 ms, max queue 0
+k=4 rate=   10/s abe_b64 : delivered 800/800, wire   1241 B, enc  13.819 ms, dec 23.308 ms, latency p50     38.50 p95     44.98 p99     46.84 ms, max queue 0
+k=4 rate=   10/s abe_bin : delivered 800/800, wire    656 B, enc  12.882 ms, dec 23.4123 ms, latency p50     36.82 p95     44.42 p99     46.90 ms, max queue 0
+k=4 rate=   10/s hybrid  : delivered 800/800, wire    164 B, enc   0.059 ms, dec 0.0474 ms, latency p50      2.18 p95      2.92 p99      3.66 ms, max queue 0
+k=4 rate=   10/s plain   : delivered 800/800, wire    131 B, enc   0.002 ms, dec 0.0037 ms, latency p50      2.23 p95      2.86 p99      3.09 ms, max queue 0
+k=4 rate=   25/s abe_b64 : delivered 2000/2000, wire   1241 B, enc   8.374 ms, dec 23.5489 ms, latency p50     32.90 p95     40.01 p99     44.67 ms, max queue 0
+k=4 rate=   25/s abe_bin : delivered 2000/2000, wire    656 B, enc  15.242 ms, dec 38.078 ms, latency p50     74.17 p95    949.10 p99    983.89 ms, max queue 24
+k=4 rate=   25/s hybrid  : delivered 2000/2000, wire    165 B, enc   0.061 ms, dec 0.0501 ms, latency p50      2.34 p95      2.84 p99      3.13 ms, max queue 1
+k=4 rate=   25/s plain   : delivered 2000/2000, wire    132 B, enc   0.002 ms, dec 0.0035 ms, latency p50      1.99 p95      2.81 p99      3.12 ms, max queue 0
+k=4 rate=   50/s abe_b64 : delivered 4000/4000, wire   1241 B, enc  13.053 ms, dec 33.1343 ms, latency p50   4739.69 p95  12353.68 p99  13068.73 ms, max queue 363
+k=4 rate=   50/s abe_bin : delivered 4000/4000, wire    656 B, enc  15.357 ms, dec 36.9164 ms, latency p50   9109.29 p95  16238.73 p99  16878.24 ms, max queue 481
+k=4 rate=   50/s hybrid  : delivered 4000/4000, wire    165 B, enc   0.065 ms, dec 0.0527 ms, latency p50      2.50 p95      2.92 p99      3.12 ms, max queue 2
+k=4 rate=   50/s plain   : delivered 4000/4000, wire    132 B, enc   0.002 ms, dec 0.0037 ms, latency p50      2.33 p95      2.79 p99      3.01 ms, max queue 0
+k=4 rate=  100/s abe_b64 : delivered 8000/8000, wire   1241 B, enc  12.896 ms, dec 34.7391 ms, latency p50  24442.36 p95  47169.33 p99  49139.16 ms, max queue 1229
+k=4 rate=  100/s abe_bin : delivered 8000/8000, wire    656 B, enc  14.665 ms, dec 36.7797 ms, latency p50  28441.80 p95  51166.43 p99  53245.41 ms, max queue 1244
+k=4 rate=  100/s hybrid  : delivered 8000/8000, wire    165 B, enc   0.057 ms, dec 0.0478 ms, latency p50      2.24 p95      2.69 p99      2.91 ms, max queue 4
+k=4 rate=  100/s plain   : delivered 8000/8000, wire    132 B, enc   0.002 ms, dec 0.003 ms, latency p50      2.06 p95      2.54 p99      2.76 ms, max queue 0
+k=8 rate=    1/s abe_b64 : delivered 160/160, wire   1239 B, enc  12.522 ms, dec 26.0894 ms, latency p50     41.05 p95     44.37 p99     47.62 ms, max queue 0
+k=8 rate=    1/s abe_bin : delivered 160/160, wire    654 B, enc  12.930 ms, dec 26.0978 ms, latency p50     40.73 p95     44.47 p99     45.13 ms, max queue 0
+k=8 rate=    1/s hybrid  : delivered 160/160, wire    164 B, enc   0.057 ms, dec 0.0444 ms, latency p50      2.44 p95     35.79 p99     37.41 ms, max queue 0
+k=8 rate=    1/s plain   : delivered 160/160, wire    130 B, enc   0.013 ms, dec 0.005 ms, latency p50      2.63 p95      3.22 p99      3.43 ms, max queue 0
+k=8 rate=   10/s abe_b64 : delivered 1600/1600, wire   1241 B, enc  13.803 ms, dec 25.9385 ms, latency p50     42.03 p95     47.72 p99     50.26 ms, max queue 0
+k=8 rate=   10/s abe_bin : delivered 1600/1600, wire    656 B, enc  14.375 ms, dec 25.8084 ms, latency p50     42.05 p95     47.43 p99     49.76 ms, max queue 0
+k=8 rate=   10/s hybrid  : delivered 1600/1600, wire    164 B, enc   0.068 ms, dec 0.0526 ms, latency p50      2.54 p95      3.31 p99      4.49 ms, max queue 0
+k=8 rate=   10/s plain   : delivered 1600/1600, wire    131 B, enc   0.002 ms, dec 0.0037 ms, latency p50      2.42 p95      3.04 p99      3.35 ms, max queue 0
+k=8 rate=   25/s abe_b64 : delivered 4000/4000, wire   1241 B, enc  12.255 ms, dec 34.7294 ms, latency p50     38.23 p95   1492.20 p99   1688.93 ms, max queue 37
+k=8 rate=   25/s abe_bin : delivered 4000/4000, wire    656 B, enc  19.203 ms, dec 49.04 ms, latency p50   2634.43 p95   4849.87 p99   5223.09 ms, max queue 107
+k=8 rate=   25/s hybrid  : delivered 4000/4000, wire    165 B, enc   0.064 ms, dec 0.0492 ms, latency p50      2.47 p95      3.08 p99      3.40 ms, max queue 1
+k=8 rate=   25/s plain   : delivered 4000/4000, wire    132 B, enc   0.002 ms, dec 0.0036 ms, latency p50      2.34 p95      3.00 p99      3.28 ms, max queue 0
+k=8 rate=   50/s abe_b64 : delivered 8000/8000, wire   1241 B, enc  16.097 ms, dec 43.1378 ms, latency p50   9212.68 p95  21848.84 p99  23079.30 ms, max queue 494
+k=8 rate=   50/s abe_bin : delivered 8000/8000, wire    656 B, enc  19.262 ms, dec 48.6418 ms, latency p50  15081.74 p95  27498.64 p99  28604.96 ms, max queue 608
+k=8 rate=   50/s hybrid  : delivered 8000/8000, wire    165 B, enc   0.067 ms, dec 0.0547 ms, latency p50      2.57 p95      3.15 p99      3.50 ms, max queue 2
+k=8 rate=   50/s plain   : delivered 8000/8000, wire    132 B, enc   0.003 ms, dec 0.0038 ms, latency p50      2.37 p95      3.07 p99      3.35 ms, max queue 0
+k=8 rate=  100/s abe_b64 : delivered 16000/16000, wire   1241 B, enc  16.161 ms, dec 46.3637 ms, latency p50  34559.38 p95  69261.09 p99  72308.07 ms, max queue 1268
+k=8 rate=  100/s abe_bin : delivered 16000/16000, wire    656 B, enc  18.816 ms, dec 48.8723 ms, latency p50  40074.11 p95  74248.95 p99  77360.76 ms, max queue 1269
+k=8 rate=  100/s hybrid  : delivered 16000/16000, wire    165 B, enc   0.064 ms, dec 0.0458 ms, latency p50      2.34 p95      2.96 p99      3.21 ms, max queue 3
+k=8 rate=  100/s plain   : delivered 16000/16000, wire    132 B, enc   0.002 ms, dec 0.0034 ms, latency p50      2.17 p95      2.73 p99      2.96 ms, max queue 0
+unauthorized subscriber, abe_b64: received 200, decrypted 0
+unauthorized subscriber, abe_bin: received 200, decrypted 0
+unauthorized subscriber, hybrid: received 200, decrypted 0
+unauthorized subscriber, plain: received 200, decrypted 200
+messages lost over all runs: 0; subscriber timeouts: 0
+k=1 plain: highest tested rate with p95 < 100 ms = 100.0 msg/s
+k=1 abe_b64: highest tested rate with p95 < 100 ms = 25.0 msg/s
+k=1 abe_bin: highest tested rate with p95 < 100 ms = 25.0 msg/s
+k=1 hybrid: highest tested rate with p95 < 100 ms = 100.0 msg/s
+k=4 plain: highest tested rate with p95 < 100 ms = 100.0 msg/s
+k=4 abe_b64: highest tested rate with p95 < 100 ms = 25.0 msg/s
+k=4 abe_bin: highest tested rate with p95 < 100 ms = 10.0 msg/s
+k=4 hybrid: highest tested rate with p95 < 100 ms = 100.0 msg/s
+k=8 plain: highest tested rate with p95 < 100 ms = 100.0 msg/s
+k=8 abe_b64: highest tested rate with p95 < 100 ms = 10.0 msg/s
+k=8 abe_bin: highest tested rate with p95 < 100 ms = 10.0 msg/s
+k=8 hybrid: highest tested rate with p95 < 100 ms = 100.0 msg/s

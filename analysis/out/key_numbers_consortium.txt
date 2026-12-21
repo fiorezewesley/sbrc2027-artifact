@@ -1,0 +1,29 @@
+T=1s delay=   0 ms V3 (n=30): key at subscriber  2019.0 ±   3.5 ms (median 2019, p95 2031); 2/3/4 blocks = 100%/0%/0%
+T=1s delay=   0 ms V4 (n=30): key at subscriber  1980.9 ±   3.8 ms (median 1981, p95 1994); 2/3/4 blocks = 100%/0%/0%
+T=1s delay=  20 ms V3 (n=30): key at subscriber  2016.3 ±   5.0 ms (median 2016, p95 2039); 2/3/4 blocks = 100%/0%/0%
+T=1s delay=  20 ms V4 (n=30): key at subscriber  1983.5 ±   4.2 ms (median 1984, p95 1998); 2/3/4 blocks = 100%/0%/0%
+T=1s delay=  50 ms V3 (n=30): key at subscriber  2016.8 ±   4.2 ms (median 2016, p95 2037); 2/3/4 blocks = 100%/0%/0%
+T=1s delay=  50 ms V4 (n=30): key at subscriber  1983.0 ±   3.9 ms (median 1981, p95 1998); 2/3/4 blocks = 100%/0%/0%
+T=1s delay= 100 ms V3 (n=30): key at subscriber  2010.5 ±   6.2 ms (median 2011, p95 2031); 2/3/4 blocks = 100%/0%/0%
+T=1s delay= 100 ms V4 (n=30): key at subscriber  1988.9 ±   6.6 ms (median 1988, p95 2015); 2/3/4 blocks = 100%/0%/0%
+T=1s delay= 200 ms V3 (n=30): key at subscriber  2454.8 ± 253.7 ms (median 2038, p95 4017); 2/3/4 blocks = 67%/23%/10%
+T=1s delay= 200 ms V4 (n=30): key at subscriber  2445.0 ± 235.5 ms (median 1991, p95 3544); 2/3/4 blocks = 60%/33%/7%
+T=1s delay= 300 ms V3 (n=30): key at subscriber  4015.7 ±   5.0 ms (median 4015, p95 4036); 2/3/4 blocks = 0%/0%/100%
+T=1s delay= 300 ms V4 (n=30): key at subscriber  3983.4 ±   5.1 ms (median 3981, p95 4005); 2/3/4 blocks = 0%/0%/100%
+T=2s delay=   0 ms V3 (n=30): key at subscriber  4022.3 ±   4.4 ms (median 4023, p95 4038); 2/3/4 blocks = 100%/0%/0%
+T=2s delay=   0 ms V4 (n=30): key at subscriber  3976.9 ±   4.2 ms (median 3976, p95 3996); 2/3/4 blocks = 100%/0%/0%
+T=2s delay=  20 ms V3 (n=26, partial): key at subscriber  4017.5 ±   5.3 ms (median 4014, p95 4035); 2/3/4 blocks = 100%/0%/0%
+T=2s delay=  20 ms V4 (n=26, partial): key at subscriber  3982.5 ±   5.5 ms (median 3981, p95 4006); 2/3/4 blocks = 100%/0%/0%
+T=1s delay=0: V3-V4 =   38.1 ms (Welch p=1.2e-21)
+T=1s delay=20: V3-V4 =   32.9 ms (Welch p=1.5e-14)
+T=1s delay=50: V3-V4 =   33.8 ms (Welch p=2e-17)
+T=1s delay=100: V3-V4 =   21.6 ms (Welch p=9e-06)
+T=1s delay=200: V3-V4 =    9.8 ms (Welch p=0.95)
+T=1s delay=300: V3-V4 =   32.3 ms (Welch p=5.4e-13)
+T=2s delay=0: V3-V4 =   45.4 ms (Welch p=6.3e-22)
+onboarding (request+grant): V3 2,334,049 gas; V4 167,973 gas -> 13.9x lower
+grant: V3 2,182,894; V4 same 2708-B envelope via event 123,333 (17.7x, storage->event); V4 compact 305 B 65,231 (33.5x total)
+integrity per message: V3 216,356; V4 event 29,007; V4 epoch root of 60 msgs 880 per message (246x lower)
+consumption: V3 236,642 per message; V4 31,350 per epoch
+V3 pending scan (eth_call): -11,609 + 16,721*n gas (R2=0.99991); exceeds a 30M block gas limit at n~1,795 requests
+functional/authorization checks: 21/21 passed

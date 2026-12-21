@@ -1,0 +1,71 @@
+[info] modes=(plain abe_b64 abe_bin hybrid) rates=(1 10 25 50 100) subs=(1 4 8) duration=20s epoch=10s
+[info] host: Model name: 12th Gen Intel(R) Core(TM) i7-1255U, 12 threads
+[build] abe_service (same compile/link commands as cpabe_split)
+-rwxr-xr-x 1 root root 188336 Dec 21 08:00 /openabe/examples/abe_service
+[self-test] bin: authorized decrypts, unauthorized denied, pipe RTT 0.198 ms
+[self-test] b64: authorized decrypts, unauthorized denied, pipe RTT 0.326 ms
+[plain_r1_k1_u0_20261221_050021] delivered 20/20 ok=20 | wire 130 B | enc 0.0015 ms | dec 0.0018 ms | latency p50 0.876 p95 2.338 p99 2.789 ms | max queue 0
+[abe_b64_r1_k1_u0_20261221_050044] delivered 20/20 ok=20 | wire 1239 B | enc 12.6901 ms | dec 21.2595 ms | latency p50 34.941 p95 39.913 p99 40.119 ms | max queue 0
+[abe_bin_r1_k1_u0_20261221_050108] delivered 20/20 ok=20 | wire 654 B | enc 12.8265 ms | dec 19.6375 ms | latency p50 33.256 p95 36.703 p99 41.259 ms | max queue 0
+[hybrid_r1_k1_u0_20261221_050132] delivered 20/20 ok=20 | wire 164 B | enc 0.0578 ms | dec 0.0491 ms | latency p50 2.36 p95 31.02 p99 35.881 ms | max queue 0
+[plain_r10_k1_u0_20261221_050156] delivered 200/200 ok=200 | wire 131 B | enc 0.0022 ms | dec 0.0033 ms | latency p50 1.94 p95 2.819 p99 3.049 ms | max queue 0
+[abe_b64_r10_k1_u0_20261221_050220] delivered 200/200 ok=200 | wire 1241 B | enc 12.7265 ms | dec 21.3149 ms | latency p50 34.788 p95 41.161 p99 44.919 ms | max queue 0
+[abe_bin_r10_k1_u0_20261221_050245] delivered 200/200 ok=200 | wire 655 B | enc 13.0162 ms | dec 21.5549 ms | latency p50 35.237 p95 41.632 p99 45.166 ms | max queue 0
+[hybrid_r10_k1_u0_20261221_050311] delivered 200/200 ok=200 | wire 164 B | enc 0.05 ms | dec 0.0408 ms | latency p50 1.394 p95 2.058 p99 2.511 ms | max queue 0
+[plain_r25_k1_u0_20261221_050335] delivered 500/500 ok=500 | wire 132 B | enc 0.0018 ms | dec 0.0028 ms | latency p50 1.369 p95 2.305 p99 2.603 ms | max queue 0
+[abe_b64_r25_k1_u0_20261221_050359] delivered 500/500 ok=500 | wire 1241 B | enc 9.1424 ms | dec 20.5168 ms | latency p50 30.245 p95 34.91 p99 37.438 ms | max queue 0
+[abe_bin_r25_k1_u0_20261221_050424] delivered 500/500 ok=500 | wire 656 B | enc 8.5287 ms | dec 20.4367 ms | latency p50 29.618 p95 33.803 p99 35.504 ms | max queue 0
+[hybrid_r25_k1_u0_20261221_050450] delivered 500/500 ok=500 | wire 165 B | enc 0.0576 ms | dec 0.0499 ms | latency p50 1.435 p95 2.728 p99 3.171 ms | max queue 1
+[plain_r50_k1_u0_20261221_050514] delivered 1000/1000 ok=1000 | wire 132 B | enc 0.0018 ms | dec 0.0031 ms | latency p50 1.49 p95 2.609 p99 2.887 ms | max queue 0
+[abe_b64_r50_k1_u0_20261221_050538] delivered 1000/1000 ok=1000 | wire 1241 B | enc 8.6084 ms | dec 19.8735 ms | latency p50 149.414 p95 365.533 p99 389.275 ms | max queue 18
+[abe_bin_r50_k1_u0_20261221_050603] delivered 1000/1000 ok=1000 | wire 656 B | enc 11.1795 ms | dec 24.9886 ms | latency p50 2297.653 p95 4909.541 p99 5047.754 ms | max queue 205
+[hybrid_r50_k1_u0_20261221_050634] delivered 1000/1000 ok=1000 | wire 165 B | enc 0.0649 ms | dec 0.0518 ms | latency p50 2.31 p95 2.948 p99 3.18 ms | max queue 1
+[plain_r100_k1_u0_20261221_050658] delivered 2000/2000 ok=2000 | wire 132 B | enc 0.0017 ms | dec 0.003 ms | latency p50 1.655 p95 2.363 p99 2.53 ms | max queue 0
+[abe_b64_r100_k1_u0_20261221_050723] delivered 2000/2000 ok=2000 | wire 1241 B | enc 10.7976 ms | dec 24.7468 ms | latency p50 15702.202 p95 28351.911 p99 29376.732 ms | max queue 1117
+[abe_bin_r100_k1_u0_20261221_050818] delivered 2000/2000 ok=2000 | wire 656 B | enc 11.1636 ms | dec 23.7717 ms | latency p50 15093.467 p95 26432.835 p99 27401.224 ms | max queue 1101
+[hybrid_r100_k1_u0_20261221_050910] delivered 2000/2000 ok=2000 | wire 165 B | enc 0.0705 ms | dec 0.0487 ms | latency p50 2.174 p95 2.589 p99 2.707 ms | max queue 3
+[plain_r1_k4_u0_20261221_050934] delivered 80/80 ok=80 | wire 130 B | enc 0.0023 ms | dec 0.0042 ms | latency p50 2.147 p95 2.723 p99 2.952 ms | max queue 0
+[abe_b64_r1_k4_u0_20261221_050958] delivered 80/80 ok=80 | wire 1239 B | enc 12.8032 ms | dec 23.6315 ms | latency p50 38.257 p95 43.906 p99 44.599 ms | max queue 0
+[abe_bin_r1_k4_u0_20261221_051022] delivered 80/80 ok=80 | wire 654 B | enc 13.0957 ms | dec 23.1749 ms | latency p50 37.639 p95 43.486 p99 45.089 ms | max queue 0
+[hybrid_r1_k4_u0_20261221_051046] delivered 80/80 ok=80 | wire 164 B | enc 0.0434 ms | dec 0.0302 ms | latency p50 0.97 p95 34.218 p99 44.577 ms | max queue 0
+[plain_r10_k4_u0_20261221_051111] delivered 800/800 ok=800 | wire 131 B | enc 0.0022 ms | dec 0.0037 ms | latency p50 2.233 p95 2.863 p99 3.094 ms | max queue 0
+[abe_b64_r10_k4_u0_20261221_051136] delivered 800/800 ok=800 | wire 1241 B | enc 13.8192 ms | dec 23.308 ms | latency p50 38.501 p95 44.978 p99 46.838 ms | max queue 0
+[abe_bin_r10_k4_u0_20261221_051201] delivered 800/800 ok=800 | wire 655 B | enc 12.8815 ms | dec 23.4123 ms | latency p50 36.824 p95 44.423 p99 46.897 ms | max queue 0
+[hybrid_r10_k4_u0_20261221_051226] delivered 800/800 ok=800 | wire 164 B | enc 0.059 ms | dec 0.0474 ms | latency p50 2.184 p95 2.916 p99 3.662 ms | max queue 0
+[plain_r25_k4_u0_20261221_051251] delivered 2000/2000 ok=2000 | wire 132 B | enc 0.0023 ms | dec 0.0035 ms | latency p50 1.985 p95 2.812 p99 3.119 ms | max queue 0
+[abe_b64_r25_k4_u0_20261221_051315] delivered 2000/2000 ok=2000 | wire 1241 B | enc 8.3737 ms | dec 23.5489 ms | latency p50 32.897 p95 40.01 p99 44.672 ms | max queue 0
+[abe_bin_r25_k4_u0_20261221_051340] delivered 2000/2000 ok=2000 | wire 656 B | enc 15.2419 ms | dec 38.078 ms | latency p50 74.166 p95 949.102 p99 983.891 ms | max queue 24
+[hybrid_r25_k4_u0_20261221_051406] delivered 2000/2000 ok=2000 | wire 165 B | enc 0.0614 ms | dec 0.0501 ms | latency p50 2.338 p95 2.841 p99 3.133 ms | max queue 1
+[plain_r50_k4_u0_20261221_051430] delivered 4000/4000 ok=4000 | wire 132 B | enc 0.0023 ms | dec 0.0037 ms | latency p50 2.33 p95 2.795 p99 3.01 ms | max queue 0
+[abe_b64_r50_k4_u0_20261221_051454] delivered 4000/4000 ok=4000 | wire 1241 B | enc 13.0533 ms | dec 33.1343 ms | latency p50 4739.688 p95 12353.685 p99 13068.728 ms | max queue 363
+[abe_bin_r50_k4_u0_20261221_051533] delivered 4000/4000 ok=4000 | wire 656 B | enc 15.3573 ms | dec 36.9164 ms | latency p50 9109.293 p95 16238.734 p99 16878.243 ms | max queue 481
+[hybrid_r50_k4_u0_20261221_051615] delivered 4000/4000 ok=4000 | wire 165 B | enc 0.0648 ms | dec 0.0527 ms | latency p50 2.505 p95 2.923 p99 3.116 ms | max queue 2
+[plain_r100_k4_u0_20261221_051639] delivered 8000/8000 ok=8000 | wire 132 B | enc 0.0018 ms | dec 0.003 ms | latency p50 2.061 p95 2.541 p99 2.762 ms | max queue 0
+[abe_b64_r100_k4_u0_20261221_051704] delivered 8000/8000 ok=8000 | wire 1241 B | enc 12.8955 ms | dec 34.7391 ms | latency p50 24442.36 p95 47169.329 p99 49139.163 ms | max queue 1229
+[abe_bin_r100_k4_u0_20261221_051819] delivered 8000/8000 ok=8000 | wire 656 B | enc 14.6645 ms | dec 36.7797 ms | latency p50 28441.804 p95 51166.427 p99 53245.409 ms | max queue 1244
+[hybrid_r100_k4_u0_20261221_051938] delivered 8000/8000 ok=8000 | wire 165 B | enc 0.0566 ms | dec 0.0478 ms | latency p50 2.237 p95 2.685 p99 2.908 ms | max queue 4
+[plain_r1_k8_u0_20261221_052002] delivered 160/160 ok=160 | wire 130 B | enc 0.0127 ms | dec 0.005 ms | latency p50 2.633 p95 3.224 p99 3.427 ms | max queue 0
+[abe_b64_r1_k8_u0_20261221_052026] delivered 160/160 ok=160 | wire 1239 B | enc 12.5217 ms | dec 26.0894 ms | latency p50 41.052 p95 44.371 p99 47.62 ms | max queue 0
+[abe_bin_r1_k8_u0_20261221_052051] delivered 160/160 ok=160 | wire 654 B | enc 12.9296 ms | dec 26.0978 ms | latency p50 40.726 p95 44.465 p99 45.13 ms | max queue 0
+[hybrid_r1_k8_u0_20261221_052115] delivered 160/160 ok=160 | wire 164 B | enc 0.0573 ms | dec 0.0444 ms | latency p50 2.444 p95 35.789 p99 37.415 ms | max queue 0
+[plain_r10_k8_u0_20261221_052139] delivered 1600/1600 ok=1600 | wire 131 B | enc 0.0023 ms | dec 0.0037 ms | latency p50 2.424 p95 3.043 p99 3.351 ms | max queue 0
+[abe_b64_r10_k8_u0_20261221_052204] delivered 1600/1600 ok=1600 | wire 1241 B | enc 13.8032 ms | dec 25.9385 ms | latency p50 42.031 p95 47.724 p99 50.255 ms | max queue 0
+[abe_bin_r10_k8_u0_20261221_052229] delivered 1600/1600 ok=1600 | wire 655 B | enc 14.3752 ms | dec 25.8084 ms | latency p50 42.046 p95 47.434 p99 49.756 ms | max queue 0
+[hybrid_r10_k8_u0_20261221_052255] delivered 1600/1600 ok=1600 | wire 164 B | enc 0.0678 ms | dec 0.0526 ms | latency p50 2.543 p95 3.313 p99 4.489 ms | max queue 0
+[plain_r25_k8_u0_20261221_052320] delivered 4000/4000 ok=4000 | wire 132 B | enc 0.0023 ms | dec 0.0036 ms | latency p50 2.34 p95 3.003 p99 3.283 ms | max queue 0
+[abe_b64_r25_k8_u0_20261221_052345] delivered 4000/4000 ok=4000 | wire 1241 B | enc 12.2548 ms | dec 34.7294 ms | latency p50 38.232 p95 1492.199 p99 1688.926 ms | max queue 37
+[abe_bin_r25_k8_u0_20261221_052412] delivered 4000/4000 ok=4000 | wire 656 B | enc 19.2032 ms | dec 49.04 ms | latency p50 2634.427 p95 4849.869 p99 5223.09 ms | max queue 107
+[hybrid_r25_k8_u0_20261221_052442] delivered 4000/4000 ok=4000 | wire 165 B | enc 0.0644 ms | dec 0.0492 ms | latency p50 2.468 p95 3.083 p99 3.404 ms | max queue 1
+[plain_r50_k8_u0_20261221_052507] delivered 8000/8000 ok=8000 | wire 132 B | enc 0.0029 ms | dec 0.0038 ms | latency p50 2.373 p95 3.067 p99 3.35 ms | max queue 0
+[abe_b64_r50_k8_u0_20261221_052532] delivered 8000/8000 ok=8000 | wire 1241 B | enc 16.0969 ms | dec 43.1378 ms | latency p50 9212.679 p95 21848.84 p99 23079.302 ms | max queue 494
+[abe_bin_r50_k8_u0_20261221_052620] delivered 8000/8000 ok=8000 | wire 656 B | enc 19.2619 ms | dec 48.6418 ms | latency p50 15081.744 p95 27498.64 p99 28604.959 ms | max queue 608
+[hybrid_r50_k8_u0_20261221_052714] delivered 8000/8000 ok=8000 | wire 165 B | enc 0.0666 ms | dec 0.0547 ms | latency p50 2.572 p95 3.153 p99 3.496 ms | max queue 2
+[plain_r100_k8_u0_20261221_052739] delivered 16000/16000 ok=16000 | wire 132 B | enc 0.0023 ms | dec 0.0034 ms | latency p50 2.166 p95 2.727 p99 2.96 ms | max queue 0
+[abe_b64_r100_k8_u0_20261221_052805] delivered 16000/16000 ok=16000 | wire 1241 B | enc 16.1608 ms | dec 46.3637 ms | latency p50 34559.38 p95 69261.088 p99 72308.072 ms | max queue 1268
+[abe_bin_r100_k8_u0_20261221_052943] delivered 16000/16000 ok=16000 | wire 656 B | enc 18.816 ms | dec 48.8723 ms | latency p50 40074.111 p95 74248.946 p99 77360.755 ms | max queue 1269
+[hybrid_r100_k8_u0_20261221_053126] delivered 16000/16000 ok=16000 | wire 165 B | enc 0.0636 ms | dec 0.0458 ms | latency p50 2.336 p95 2.955 p99 3.21 ms | max queue 3
+[plain_r10_k1_u1_20261221_053151] delivered 200/200 ok=200 | wire 131 B | enc 0.0024 ms | dec 0.0048 ms | latency p50 2.42 p95 2.976 p99 3.266 ms | max queue 0 | unauthorized decrypted 200/200
+[abe_b64_r10_k1_u1_20261221_053213] delivered 200/200 ok=200 | wire 1241 B | enc 12.9528 ms | dec 21.4566 ms | latency p50 35.624 p95 42.177 p99 44.046 ms | max queue 0 | unauthorized decrypted 0/200
+[abe_bin_r10_k1_u1_20261221_053236] delivered 200/200 ok=200 | wire 655 B | enc 12.7841 ms | dec 21.3473 ms | latency p50 35.339 p95 41.971 p99 45.39 ms | max queue 0 | unauthorized decrypted 0/200
+[hybrid_r10_k1_u1_20261221_053259] delivered 200/200 ok=200 | wire 164 B | enc 0.0676 ms | dec 0.0577 ms | latency p50 2.534 p95 3.079 p99 3.989 ms | max queue 0 | unauthorized decrypted 0/200
+[done] results in /home/fiorezewesley/Documentos/nova-stack-dez26/sbrc2027/e2e/results (summary_e2e.csv)

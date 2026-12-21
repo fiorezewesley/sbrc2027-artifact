@@ -1,0 +1,22 @@
+{
+  "label": "d0",
+  "chain_id": 1338,
+  "reps": 30,
+  "warmup": 2,
+  "poll_s": 0.02,
+  "v3": "0x3705f9a7B78474f238904bd5C8A9270B57941642",
+  "v4": "0x674Ea7DD8D04D291e0202f073b61cf3D26f49bF2",
+  "test_mode": false,
+  "validators": [
+    "0x0835360056e0d216c036cd168bad31afa04133dd",
+    "0x4ea3a347d8633a637c898e9b23c3df7086402d9c",
+    "0xc2577a239a040adfa7133b25e42e17a7a0ad8592",
+    "0xd51bd333dffc8786ba5acb612b53ff596ca405c0"
+  ],
+  "peers": {
+    "manufacturer": 3,
+    "vendor": 3,
+    "logistics": 3,
+    "auditor": 3
+  }
+}

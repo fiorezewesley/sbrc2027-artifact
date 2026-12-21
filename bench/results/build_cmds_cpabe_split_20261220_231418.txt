@@ -1,0 +1,2 @@
+g++ -std=c++11  -pthread -Wall -g -O2 -DSSL_LIB_INIT -I/deps/root/include -I/root/include "-I/usr/local/include"   -c -o cpabe_split.o cpabe_split.cpp
+g++ -o cpabe_split -std=c++11  -pthread -Wall -g -O2 -DSSL_LIB_INIT -I/deps/root/include -I/root/include "-I/usr/local/include" -L/deps/root/lib -L/root/lib "-L/usr/local/lib" cpabe_split.cpp -lcrypto -lrelic -lrelic_ec -lopenabe

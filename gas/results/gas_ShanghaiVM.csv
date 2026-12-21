@@ -1,0 +1,46 @@
+scenario,contract,operation,parameter,gas
+deploy,V3,deploy,,3526453
+bootstrap,V3,registerDevice (first),,99850
+bootstrap,V3,registerDevice (first),sub,99898
+bootstrap,V3,registerSubscriberAttributes (first),,55038
+bootstrap,V3,registerTopicPolicy (first),,74986
+bootstrap,V3,registerDevice (update),,40150
+bootstrap,V3,registerDevice (update),sub,40198
+bootstrap,V3,registerSubscriberAttributes (update),,35138
+bootstrap,V3,registerTopicPolicy (update),,35186
+onboarding,V3,requestAccess,,168255
+onboarding,V3,requestAccess (subsequent),,151155
+onboarding,V3,grantEncryptedKey,encUSK=2708 B (PoC),2182894
+data,V3,storeProtectedMessage,per message,216356
+data,V3,storeConsumptionEvent,per message,236642
+scan,V3,getPendingAccessRequests (eth_call),n=10,182083
+scan,V3,getPendingAccessRequests (eth_call),n=50,826161
+scan,V3,getPendingAccessRequests (eth_call),n=100,1645898
+scan,V3,getPendingAccessRequests (eth_call),n=200,3300011
+scan,V3,getPendingAccessRequests (eth_call),n=400,6696064
+deploy,V4,deploy,,2473317
+bootstrap,V4,registerOrganization,manufacturer,46919
+bootstrap,V4,registerOrganization,vendor,46907
+bootstrap,V4,registerOrganization,logistics,46919
+bootstrap,V4,registerOrganization,auditor,46919
+bootstrap,V4,registerDevice (first),,49100
+bootstrap,V4,registerSubscriber (first),,72892
+bootstrap,V4,setSubscriberAttributes (first),,52353
+bootstrap,V4,registerTopic (first),,97320
+bootstrap,V4,registerDevice (update),,29214
+bootstrap,V4,registerSubscriber (update),,33111
+bootstrap,V4,setSubscriberAttributes (update),,32453
+bootstrap,V4,registerTopic (update),,40439
+onboarding,V4,requestAccess,,119842
+onboarding,V4,grantKey,encUSK=2708 B (PoC envelope),123333
+onboarding,V4,requestAccess (subsequent),,102742
+onboarding,V4,grantKey,"encUSK=305 B (binary, 1 attr)",65219
+onboarding,V4,grantKey,"encUSK=359 B (binary, 2 attr)",66647
+onboarding,V4,grantKey,"encUSK=521 B (binary, 5 attr)",70518
+onboarding,V4,grantKey,"encUSK=791 B (binary, 10 attr)",76915
+onboarding,V4,grantKey,"encUSK=1331 B (binary, 20 attr)",89991
+onboarding,V4,grantKey (main),"encUSK=305 B (binary, 1 attr)",65231
+data,V4,recordMessage,per message,29007
+data,V4,recordEpochRoot,per epoch,52822
+data,V4,recordConsumption,per epoch,31350
+revocation,V4,revokeAccess,,40004

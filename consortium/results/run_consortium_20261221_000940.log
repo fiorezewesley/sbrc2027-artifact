@@ -1,0 +1,290 @@
+[info] delays: 20 100 200 300 ms | reps: 30 | settle: 15s
+================================================================ delay 20 ms
+[netem] one-way delay 20 ms between validators
+[netem] avg RTT manufacturer->vendor validator: 40.353 ms
+[netem] avg RTT manufacturer->host (RPC path):   0.137 ms
+[netem] expected validator RTT ~40 ms -> OK
+[deploy] chain 1338; V3 owner = AA account; V4 consortium admin = manufacturer
+[deploy] V3 at 0x7faA00b0432061be50c05Ee6517b05d9A53A4Ca5, V4 at 0x803257696c9C08E8f428d70928b3Ec2A70CfC572; bootstrap done
+[d20] V3 rep  -1: req    970.5 ms | seen by AA    981.1 | grant   1003.3 | key at subscriber   2001.0 | gas 168255+2182894
+[d20] V4 rep  -1: req    968.9 ms | seen by AA    973.4 | grant   1001.2 | key at subscriber   1985.6 | gas 119842+65219
+[d20] V3 rep   0: req    993.6 ms | seen by AA   1002.1 | grant   1004.0 | key at subscriber   2027.5 | gas 151155+2182894
+[d20] V4 rep   0: req    971.9 ms | seen by AA    976.0 | grant    999.2 | key at subscriber   1984.9 | gas 102742+65219
+[d20] V3 rep   1: req    982.4 ms | seen by AA    990.3 | grant   1001.3 | key at subscriber   2006.3 | gas 151155+2182894
+[d20] V4 rep   1: req    962.4 ms | seen by AA    967.2 | grant    998.0 | key at subscriber   1976.0 | gas 102742+65219
+[d20] V3 rep   2: req    993.4 ms | seen by AA   1001.5 | grant    996.1 | key at subscriber   2015.8 | gas 151155+2182894
+[d20] V4 rep   2: req   1005.9 ms | seen by AA   1013.1 | grant    956.4 | key at subscriber   1980.2 | gas 102742+65219
+[d20] V3 rep   3: req    991.1 ms | seen by AA    999.3 | grant   1021.6 | key at subscriber   2039.8 | gas 151155+2182894
+[d20] V4 rep   3: req    953.0 ms | seen by AA    956.8 | grant   1014.6 | key at subscriber   1982.7 | gas 102742+65219
+[d20] V3 rep   4: req    971.8 ms | seen by AA    980.1 | grant   1002.2 | key at subscriber   1998.6 | gas 151155+2182894
+[d20] V4 rep   4: req    974.2 ms | seen by AA    977.8 | grant   1005.9 | key at subscriber   1994.5 | gas 102742+65219
+[d20] V3 rep   5: req    992.1 ms | seen by AA   1000.4 | grant    988.9 | key at subscriber   2006.3 | gas 151155+2182894
+[d20] V4 rep   5: req    999.6 ms | seen by AA   1005.1 | grant    971.1 | key at subscriber   1986.4 | gas 102742+65219
+[d20] V3 rep   6: req    990.3 ms | seen by AA    999.4 | grant    999.5 | key at subscriber   2015.6 | gas 151155+2182894
+[d20] V4 rep   6: req    978.7 ms | seen by AA    983.3 | grant   1003.5 | key at subscriber   1998.0 | gas 102742+65219
+[d20] V3 rep   7: req    993.6 ms | seen by AA   1008.4 | grant    971.2 | key at subscriber   1995.4 | gas 151155+2182894
+[d20] V4 rep   7: req    979.2 ms | seen by AA    982.8 | grant    995.8 | key at subscriber   1989.0 | gas 102742+65219
+[d20] V3 rep   8: req   1001.5 ms | seen by AA   1010.0 | grant    990.9 | key at subscriber   2017.4 | gas 151155+2182894
+[d20] V4 rep   8: req    980.0 ms | seen by AA    984.2 | grant    998.8 | key at subscriber   1993.5 | gas 102742+65219
+[d20] V3 rep   9: req    979.2 ms | seen by AA    988.9 | grant   1003.6 | key at subscriber   2013.9 | gas 151155+2182894
+[d20] V4 rep   9: req    974.1 ms | seen by AA    978.5 | grant    979.3 | key at subscriber   1968.0 | gas 102742+65219
+[d20] V3 rep  10: req   1004.5 ms | seen by AA   1014.0 | grant    987.4 | key at subscriber   2017.7 | gas 151155+2182894
+[d20] V4 rep  10: req    986.1 ms | seen by AA    990.7 | grant    988.0 | key at subscriber   1989.3 | gas 102742+65219
+[d20] V3 rep  11: req    984.0 ms | seen by AA    993.0 | grant   1012.9 | key at subscriber   2029.3 | gas 151155+2182894
+[d20] V4 rep  11: req    969.4 ms | seen by AA    973.7 | grant    988.2 | key at subscriber   1973.5 | gas 102742+65219
+[d20] V3 rep  12: req    999.9 ms | seen by AA   1009.4 | grant    981.9 | key at subscriber   2010.5 | gas 151155+2182894
+[d20] V4 rep  12: req    981.8 ms | seen by AA    986.1 | grant    984.2 | key at subscriber   1982.8 | gas 102742+65219
+[d20] V3 rep  13: req    999.2 ms | seen by AA   1008.4 | grant    998.5 | key at subscriber   2022.2 | gas 151155+2182894
+[d20] V4 rep  13: req    982.9 ms | seen by AA    991.5 | grant    977.0 | key at subscriber   1979.2 | gas 102742+65219
+[d20] V3 rep  14: req   1003.7 ms | seen by AA   1012.0 | grant    980.0 | key at subscriber   2009.9 | gas 151155+2182894
+[d20] V4 rep  14: req    986.0 ms | seen by AA    992.8 | grant    992.6 | key at subscriber   1996.1 | gas 102742+65219
+[d20] V3 rep  15: req    984.5 ms | seen by AA    992.5 | grant    994.5 | key at subscriber   2002.7 | gas 151155+2182894
+[d20] V4 rep  15: req    978.2 ms | seen by AA    982.0 | grant    999.7 | key at subscriber   1991.6 | gas 102742+65219
+[d20] V3 rep  16: req    989.0 ms | seen by AA    997.0 | grant   1016.5 | key at subscriber   2030.7 | gas 151155+2182894
+[d20] V4 rep  16: req    953.8 ms | seen by AA    959.4 | grant   1005.4 | key at subscriber   1975.3 | gas 102742+65219
+[d20] V3 rep  17: req   1000.2 ms | seen by AA   1009.6 | grant    993.7 | key at subscriber   2019.8 | gas 151155+2182894
+[d20] V4 rep  17: req    973.1 ms | seen by AA    977.2 | grant    982.4 | key at subscriber   1969.4 | gas 102742+65219
+[d20] V3 rep  18: req    990.3 ms | seen by AA    997.8 | grant   1007.8 | key at subscriber   2023.1 | gas 151155+2182894
+[d20] V4 rep  18: req    977.0 ms | seen by AA    981.7 | grant   1012.8 | key at subscriber   2012.8 | gas 102742+65219
+[d20] V3 rep  19: req    966.3 ms | seen by AA    974.2 | grant    992.1 | key at subscriber   1985.1 | gas 151155+2182894
+[d20] V4 rep  19: req    974.3 ms | seen by AA    978.0 | grant    998.5 | key at subscriber   1987.0 | gas 102742+65219
+[d20] V3 rep  20: req    997.2 ms | seen by AA   1006.2 | grant    995.8 | key at subscriber   2018.4 | gas 151155+2182894
+[d20] V4 rep  20: req    968.1 ms | seen by AA    972.0 | grant   1010.2 | key at subscriber   1992.9 | gas 102742+65219
+[d20] V3 rep  21: req    984.1 ms | seen by AA    999.3 | grant    986.7 | key at subscriber   2002.3 | gas 151155+2182894
+[d20] V4 rep  21: req    973.0 ms | seen by AA    976.9 | grant   1010.2 | key at subscriber   1998.8 | gas 102742+65219
+[d20] V3 rep  22: req    989.0 ms | seen by AA    997.7 | grant    993.5 | key at subscriber   2007.1 | gas 151155+2182894
+[d20] V4 rep  22: req    981.1 ms | seen by AA    985.4 | grant    978.0 | key at subscriber   1974.6 | gas 102742+65219
+[d20] V3 rep  23: req   1000.3 ms | seen by AA   1010.1 | grant    996.9 | key at subscriber   2029.5 | gas 151155+2182894
+[d20] V4 rep  23: req    955.1 ms | seen by AA    958.9 | grant   1017.7 | key at subscriber   1986.6 | gas 102742+65219
+[d20] V3 rep  24: req    993.0 ms | seen by AA   1002.2 | grant    997.7 | key at subscriber   2015.4 | gas 151155+2182894
+[d20] V4 rep  24: req    957.3 ms | seen by AA    961.3 | grant    995.0 | key at subscriber   1968.0 | gas 102742+65219
+[d20] V3 rep  25: req   1012.7 ms | seen by AA   1021.7 | grant    987.1 | key at subscriber   2025.6 | gas 151155+2182894
+[d20] V4 rep  25: req    977.0 ms | seen by AA    981.3 | grant    983.7 | key at subscriber   1984.2 | gas 102742+65219
+[d20] V3 rep  26: req    996.1 ms | seen by AA   1006.2 | grant    992.5 | key at subscriber   2015.5 | gas 151155+2182894
+[d20] V4 rep  26: req    967.2 ms | seen by AA    970.9 | grant   1008.8 | key at subscriber   1990.7 | gas 102742+65219
+[d20] V3 rep  27: req    985.2 ms | seen by AA   1000.3 | grant    989.6 | key at subscriber   2006.7 | gas 151155+2182894
+[d20] V4 rep  27: req    984.5 ms | seen by AA    988.6 | grant    976.0 | key at subscriber   1975.3 | gas 102742+65219
+[d20] V3 rep  28: req    992.2 ms | seen by AA   1002.0 | grant   1016.2 | key at subscriber   2037.0 | gas 151155+2182894
+[d20] V4 rep  28: req    957.0 ms | seen by AA    960.7 | grant    996.6 | key at subscriber   1967.6 | gas 102742+65219
+[d20] V3 rep  29: req    981.5 ms | seen by AA    992.4 | grant   1024.0 | key at subscriber   2031.8 | gas 151155+2182894
+[d20] V4 rep  29: req    974.7 ms | seen by AA    979.5 | grant    971.7 | key at subscriber   1963.6 | gas 102742+65219
+[d20] V3 rep  30: req    990.9 ms | seen by AA   1004.6 | grant   1020.0 | key at subscriber   2041.1 | gas 151155+2182894
+[d20] V4 rep  30: req    967.8 ms | seen by AA    972.0 | grant    995.1 | key at subscriber   1977.4 | gas 102742+65219
+[done] /home/fiorezewesley/Documentos/nova-stack-dez26/sbrc2027/consortium/results/latency_d20_20261221_001019.csv
+================================================================ delay 100 ms
+[netem] one-way delay 100 ms between validators
+[netem] avg RTT manufacturer->vendor validator: 200.321 ms
+[netem] avg RTT manufacturer->host (RPC path):   0.125 ms
+[netem] expected validator RTT ~200 ms -> OK
+[deploy] chain 1338; V3 owner = AA account; V4 consortium admin = manufacturer
+[deploy] V3 at 0x7d4196D51ef575E82dc4034d98f801761F43E52e, V4 at 0x54405B8Dd1433f6237084d0FeBb720F6c4fb6Af7; bootstrap done
+[d100] V3 rep  -1: req    999.6 ms | seen by AA   1008.9 | grant    993.5 | key at subscriber   2016.1 | gas 168255+2182894
+[d100] V4 rep  -1: req    975.5 ms | seen by AA    984.1 | grant    991.8 | key at subscriber   1993.3 | gas 119842+65219
+[d100] V3 rep   0: req    970.7 ms | seen by AA    978.0 | grant   1017.1 | key at subscriber   2008.5 | gas 151155+2182894
+[d100] V4 rep   0: req    966.5 ms | seen by AA    972.0 | grant   1013.6 | key at subscriber   1995.8 | gas 102742+65219
+[d100] V3 rep   1: req    973.3 ms | seen by AA    984.0 | grant   1012.6 | key at subscriber   2010.3 | gas 151155+2182894
+[d100] V4 rep   1: req    976.6 ms | seen by AA    979.9 | grant   1005.7 | key at subscriber   2003.2 | gas 102742+65219
+[d100] V3 rep   2: req    967.3 ms | seen by AA    975.5 | grant    990.2 | key at subscriber   1979.3 | gas 151155+2182894
+[d100] V4 rep   2: req    973.6 ms | seen by AA    977.4 | grant   1009.6 | key at subscriber   1997.2 | gas 102742+65219
+[d100] V3 rep   3: req   1004.3 ms | seen by AA   1017.2 | grant    981.9 | key at subscriber   2021.3 | gas 151155+2182894
+[d100] V4 rep   3: req    973.5 ms | seen by AA    978.0 | grant    979.0 | key at subscriber   1973.3 | gas 102742+65219
+[d100] V3 rep   4: req    996.5 ms | seen by AA   1004.4 | grant    990.2 | key at subscriber   2011.3 | gas 151155+2182894
+[d100] V4 rep   4: req    974.4 ms | seen by AA    978.3 | grant   1003.7 | key at subscriber   1996.8 | gas 102742+65219
+[d100] V3 rep   5: req    976.7 ms | seen by AA    984.5 | grant   1009.7 | key at subscriber   2013.7 | gas 151155+2182894
+[d100] V4 rep   5: req    968.0 ms | seen by AA    974.0 | grant    998.9 | key at subscriber   1983.5 | gas 102742+65219
+[d100] V3 rep   6: req    979.5 ms | seen by AA    991.1 | grant    995.0 | key at subscriber   1996.6 | gas 151155+2182894
+[d100] V4 rep   6: req    988.6 ms | seen by AA    992.9 | grant    994.6 | key at subscriber   1998.4 | gas 102742+65219
+[d100] V3 rep   7: req    993.4 ms | seen by AA   1001.4 | grant    991.6 | key at subscriber   2007.5 | gas 151155+2182894
+[d100] V4 rep   7: req    999.9 ms | seen by AA   1004.6 | grant    984.6 | key at subscriber   2002.2 | gas 102742+65219
+[d100] V3 rep   8: req    979.3 ms | seen by AA    987.8 | grant    994.2 | key at subscriber   1997.3 | gas 151155+2182894
+[d100] V4 rep   8: req    973.9 ms | seen by AA    977.6 | grant   1026.3 | key at subscriber   2023.8 | gas 102742+65219
+[d100] V3 rep   9: req    966.3 ms | seen by AA    974.0 | grant    986.5 | key at subscriber   1975.5 | gas 151155+2182894
+[d100] V4 rep   9: req    972.4 ms | seen by AA    976.0 | grant   1011.5 | key at subscriber   2002.2 | gas 102742+65219
+[d100] V3 rep  10: req    993.2 ms | seen by AA   1006.0 | grant    993.6 | key at subscriber   2021.5 | gas 151155+2182894
+[d100] V4 rep  10: req    950.1 ms | seen by AA    953.9 | grant   1000.1 | key at subscriber   1962.8 | gas 102742+65219
+[d100] V3 rep  11: req   1010.7 ms | seen by AA   1021.2 | grant    981.1 | key at subscriber   2027.7 | gas 151155+2182894
+[d100] V4 rep  11: req    979.0 ms | seen by AA    985.5 | grant   1003.1 | key at subscriber   2005.3 | gas 102742+65219
+[d100] V3 rep  12: req    965.2 ms | seen by AA    973.5 | grant    994.9 | key at subscriber   1984.7 | gas 151155+2182894
+[d100] V4 rep  12: req    969.1 ms | seen by AA    972.7 | grant   1013.4 | key at subscriber   1996.2 | gas 102742+65219
+[d100] V3 rep  13: req    991.6 ms | seen by AA   1000.3 | grant   1007.7 | key at subscriber   2023.1 | gas 151155+2182894
+[d100] V4 rep  13: req    961.7 ms | seen by AA    967.0 | grant    996.1 | key at subscriber   1977.3 | gas 102742+65219
+[d100] V3 rep  14: req    975.7 ms | seen by AA    986.4 | grant   1003.0 | key at subscriber   2004.5 | gas 151155+2182894
+[d100] V4 rep  14: req    971.9 ms | seen by AA    976.1 | grant   1021.2 | key at subscriber   2015.5 | gas 102742+65219
+[d100] V3 rep  15: req    983.5 ms | seen by AA    991.6 | grant    992.0 | key at subscriber   2000.6 | gas 151155+2182894
+[d100] V4 rep  15: req    976.2 ms | seen by AA    983.2 | grant    974.8 | key at subscriber   1975.6 | gas 102742+65219
+[d100] V3 rep  16: req    980.3 ms | seen by AA    991.6 | grant   1019.8 | key at subscriber   2031.0 | gas 151155+2182894
+[d100] V4 rep  16: req    950.7 ms | seen by AA    955.4 | grant    992.4 | key at subscriber   1958.7 | gas 102742+65219
+[d100] V3 rep  17: req   1008.9 ms | seen by AA   1024.1 | grant    978.2 | key at subscriber   2017.2 | gas 151155+2182894
+[d100] V4 rep  17: req    979.1 ms | seen by AA    985.6 | grant   1011.9 | key at subscriber   2011.3 | gas 102742+65219
+[d100] V3 rep  18: req    974.6 ms | seen by AA    982.7 | grant    997.5 | key at subscriber   1996.5 | gas 151155+2182894
+[d100] V4 rep  18: req    958.8 ms | seen by AA    962.8 | grant   1013.8 | key at subscriber   1987.2 | gas 102742+65219
+[d100] V3 rep  19: req    977.8 ms | seen by AA    993.4 | grant   1010.3 | key at subscriber   2027.6 | gas 151155+2182894
+[d100] V4 rep  19: req    966.4 ms | seen by AA    972.6 | grant    992.4 | key at subscriber   1979.3 | gas 102742+65219
+[d100] V3 rep  20: req    973.5 ms | seen by AA    982.6 | grant   1017.4 | key at subscriber   2027.3 | gas 151155+2182894
+[d100] V4 rep  20: req    947.0 ms | seen by AA    950.7 | grant    995.3 | key at subscriber   1964.0 | gas 102742+65219
+[d100] V3 rep  21: req    986.0 ms | seen by AA   1000.1 | grant    987.3 | key at subscriber   2003.3 | gas 151155+2182894
+[d100] V4 rep  21: req    978.3 ms | seen by AA    982.0 | grant    991.5 | key at subscriber   1982.4 | gas 102742+65219
+[d100] V3 rep  22: req   1017.0 ms | seen by AA   1030.2 | grant    970.9 | key at subscriber   2017.7 | gas 151155+2182894
+[d100] V4 rep  22: req   1001.3 ms | seen by AA   1009.0 | grant    987.6 | key at subscriber   2013.5 | gas 102742+65219
+[d100] V3 rep  23: req    988.1 ms | seen by AA   1004.4 | grant    976.7 | key at subscriber   2005.0 | gas 151155+2182894
+[d100] V4 rep  23: req    956.6 ms | seen by AA    960.5 | grant    999.1 | key at subscriber   1970.0 | gas 102742+65219
+[d100] V3 rep  24: req   1009.5 ms | seen by AA   1022.2 | grant    998.6 | key at subscriber   2045.9 | gas 151155+2182894
+[d100] V4 rep  24: req    959.4 ms | seen by AA    964.7 | grant    986.3 | key at subscriber   1961.0 | gas 102742+65219
+[d100] V3 rep  25: req    994.4 ms | seen by AA   1003.8 | grant    994.1 | key at subscriber   2016.1 | gas 151155+2182894
+[d100] V4 rep  25: req    986.6 ms | seen by AA    992.6 | grant    987.1 | key at subscriber   1988.7 | gas 102742+65219
+[d100] V3 rep  26: req    983.1 ms | seen by AA    998.6 | grant   1013.1 | key at subscriber   2031.2 | gas 151155+2182894
+[d100] V4 rep  26: req    964.8 ms | seen by AA    970.3 | grant    987.7 | key at subscriber   1974.0 | gas 102742+65219
+[d100] V3 rep  27: req    967.8 ms | seen by AA    983.3 | grant    996.8 | key at subscriber   1995.5 | gas 151155+2182894
+[d100] V4 rep  27: req    988.6 ms | seen by AA    994.0 | grant    992.1 | key at subscriber   1999.0 | gas 102742+65219
+[d100] V3 rep  28: req    995.7 ms | seen by AA   1008.4 | grant    978.5 | key at subscriber   2003.0 | gas 151155+2182894
+[d100] V4 rep  28: req    969.4 ms | seen by AA    974.7 | grant   1022.7 | key at subscriber   2007.9 | gas 102742+65219
+[d100] V3 rep  29: req    985.6 ms | seen by AA    999.4 | grant    979.1 | key at subscriber   1994.3 | gas 151155+2182894
+[d100] V4 rep  29: req    986.1 ms | seen by AA    993.5 | grant    973.2 | key at subscriber   1978.1 | gas 102742+65219
+[d100] V3 rep  30: req    991.1 ms | seen by AA   1000.9 | grant   1012.0 | key at subscriber   2028.3 | gas 151155+2182894
+[d100] V4 rep  30: req    962.9 ms | seen by AA    969.4 | grant    995.9 | key at subscriber   1976.9 | gas 102742+65219
+[done] /home/fiorezewesley/Documentos/nova-stack-dez26/sbrc2027/consortium/results/latency_d100_20261221_001306.csv
+================================================================ delay 200 ms
+[netem] one-way delay 200 ms between validators
+[netem] avg RTT manufacturer->vendor validator: 400.387 ms
+[netem] avg RTT manufacturer->host (RPC path):   0.075 ms
+[netem] expected validator RTT ~400 ms -> OK
+[deploy] chain 1338; V3 owner = AA account; V4 consortium admin = manufacturer
+[deploy] V3 at 0x4670AB705F1b8bAd75860A9ACF1D385724164C3C, V4 at 0x44a1a3f44d3450149eFB8D9d04A7c7Ee522b8148; bootstrap done
+[d200] V3 rep  -1: req   1979.5 ms | seen by AA   1997.4 | grant    986.7 | key at subscriber   3005.6 | gas 168255+2182894
+[d200] V4 rep  -1: req    975.8 ms | seen by AA    983.8 | grant   1978.2 | key at subscriber   2974.1 | gas 119842+65219
+[d200] V3 rep   0: req   2005.7 ms | seen by AA   2017.9 | grant    989.3 | key at subscriber   3026.8 | gas 151155+2182894
+[d200] V4 rep   0: req   1953.6 ms | seen by AA   1957.3 | grant   1002.4 | key at subscriber   2971.3 | gas 102742+65219
+[d200] V3 rep   1: req    982.3 ms | seen by AA    994.1 | grant   1017.4 | key at subscriber   2027.6 | gas 151155+2182894
+[d200] V4 rep   1: req   1964.2 ms | seen by AA   1968.3 | grant    981.4 | key at subscriber   2961.2 | gas 102742+65219
+[d200] V3 rep   2: req   1008.1 ms | seen by AA   1022.5 | grant    999.7 | key at subscriber   2039.8 | gas 151155+2182894
+[d200] V4 rep   2: req    965.8 ms | seen by AA    973.4 | grant    999.6 | key at subscriber   1987.8 | gas 102742+65219
+[d200] V3 rep   3: req    957.6 ms | seen by AA    964.9 | grant   1008.4 | key at subscriber   1998.4 | gas 151155+2182894
+[d200] V4 rep   3: req    987.3 ms | seen by AA    994.5 | grant    971.6 | key at subscriber   1983.9 | gas 102742+65219
+[d200] V3 rep   4: req    993.1 ms | seen by AA   1005.2 | grant   1010.4 | key at subscriber   2036.3 | gas 151155+2182894
+[d200] V4 rep   4: req    958.2 ms | seen by AA    965.7 | grant   1990.2 | key at subscriber   2969.3 | gas 102742+65219
+[d200] V3 rep   5: req    977.3 ms | seen by AA    985.0 | grant   2000.3 | key at subscriber   3004.0 | gas 151155+2182894
+[d200] V4 rep   5: req   1977.4 ms | seen by AA   1985.5 | grant   2001.5 | key at subscriber   4001.1 | gas 102742+65219
+[d200] V3 rep   6: req    983.3 ms | seen by AA    995.7 | grant    989.8 | key at subscriber   2000.0 | gas 151155+2182894
+[d200] V4 rep   6: req    976.5 ms | seen by AA    982.8 | grant   1982.6 | key at subscriber   2981.7 | gas 102742+65219
+[d200] V3 rep   7: req    995.0 ms | seen by AA   1003.0 | grant   1013.4 | key at subscriber   2040.3 | gas 151155+2182894
+[d200] V4 rep   7: req    947.9 ms | seen by AA    952.3 | grant    997.5 | key at subscriber   1957.7 | gas 102742+65219
+[d200] V3 rep   8: req   1008.1 ms | seen by AA   1020.2 | grant   1981.0 | key at subscriber   3015.5 | gas 151155+2182894
+[d200] V4 rep   8: req    969.1 ms | seen by AA    974.9 | grant   1005.9 | key at subscriber   1990.7 | gas 102742+65219
+[d200] V3 rep   9: req    993.1 ms | seen by AA   1003.6 | grant   1991.4 | key at subscriber   3009.6 | gas 151155+2182894
+[d200] V4 rep   9: req    995.7 ms | seen by AA   1002.2 | grant    980.6 | key at subscriber   1999.3 | gas 102742+65219
+[d200] V3 rep  10: req   1970.6 ms | seen by AA   1986.1 | grant   1021.4 | key at subscriber   3033.8 | gas 151155+2182894
+[d200] V4 rep  10: req    949.3 ms | seen by AA    953.2 | grant   1003.7 | key at subscriber   1973.3 | gas 102742+65219
+[d200] V3 rep  11: req    977.3 ms | seen by AA    989.5 | grant    994.7 | key at subscriber   2006.5 | gas 151155+2182894
+[d200] V4 rep  11: req    970.5 ms | seen by AA    978.4 | grant   1986.9 | key at subscriber   2978.2 | gas 102742+65219
+[d200] V3 rep  12: req    991.7 ms | seen by AA   1003.2 | grant    983.4 | key at subscriber   2001.5 | gas 151155+2182894
+[d200] V4 rep  12: req    990.5 ms | seen by AA    996.9 | grant    984.6 | key at subscriber   1991.5 | gas 102742+65219
+[d200] V3 rep  13: req   1014.9 ms | seen by AA   1030.5 | grant    991.0 | key at subscriber   2038.7 | gas 151155+2182894
+[d200] V4 rep  13: req    953.6 ms | seen by AA    959.6 | grant    993.9 | key at subscriber   1964.0 | gas 102742+65219
+[d200] V3 rep  14: req   1000.1 ms | seen by AA   1009.3 | grant   1005.3 | key at subscriber   2032.1 | gas 151155+2182894
+[d200] V4 rep  14: req    951.2 ms | seen by AA    956.7 | grant    997.5 | key at subscriber   1963.7 | gas 102742+65219
+[d200] V3 rep  15: req   2001.3 ms | seen by AA   2015.2 | grant   1979.5 | key at subscriber   4014.4 | gas 151155+2182894
+[d200] V4 rep  15: req   1991.3 ms | seen by AA   1996.9 | grant    991.3 | key at subscriber   2999.8 | gas 102742+65219
+[d200] V3 rep  16: req   1972.7 ms | seen by AA   1983.0 | grant   2019.8 | key at subscriber   4018.7 | gas 151155+2182894
+[d200] V4 rep  16: req    965.6 ms | seen by AA    972.2 | grant   1005.4 | key at subscriber   1988.2 | gas 102742+65219
+[d200] V3 rep  17: req    974.7 ms | seen by AA    989.8 | grant    992.6 | key at subscriber   1998.6 | gas 151155+2182894
+[d200] V4 rep  17: req    984.4 ms | seen by AA    992.0 | grant    994.2 | key at subscriber   1999.0 | gas 102742+65219
+[d200] V3 rep  18: req    973.9 ms | seen by AA    981.3 | grant   1016.3 | key at subscriber   2014.9 | gas 151155+2182894
+[d200] V4 rep  18: req   1970.0 ms | seen by AA   1977.2 | grant   1998.5 | key at subscriber   3990.0 | gas 102742+65219
+[d200] V3 rep  19: req    970.8 ms | seen by AA    987.0 | grant   1001.0 | key at subscriber   2002.4 | gas 151155+2182894
+[d200] V4 rep  19: req    962.7 ms | seen by AA    968.5 | grant   1004.6 | key at subscriber   1987.7 | gas 102742+65219
+[d200] V3 rep  20: req    994.3 ms | seen by AA   1007.2 | grant    991.7 | key at subscriber   2015.7 | gas 151155+2182894
+[d200] V4 rep  20: req    954.1 ms | seen by AA    958.1 | grant   1000.4 | key at subscriber   1972.3 | gas 102742+65219
+[d200] V3 rep  21: req   1996.6 ms | seen by AA   2007.2 | grant   1004.6 | key at subscriber   3026.1 | gas 151155+2182894
+[d200] V4 rep  21: req    974.6 ms | seen by AA    982.8 | grant   1975.8 | key at subscriber   2968.7 | gas 102742+65219
+[d200] V3 rep  22: req   1017.0 ms | seen by AA   1030.7 | grant    989.8 | key at subscriber   2044.1 | gas 151155+2182894
+[d200] V4 rep  22: req    953.8 ms | seen by AA    959.5 | grant    981.4 | key at subscriber   1950.6 | gas 102742+65219
+[d200] V3 rep  23: req   1011.0 ms | seen by AA   1022.8 | grant    999.6 | key at subscriber   2037.9 | gas 151155+2182894
+[d200] V4 rep  23: req    978.3 ms | seen by AA    985.0 | grant    975.2 | key at subscriber   1970.3 | gas 102742+65219
+[d200] V3 rep  24: req    996.0 ms | seen by AA   1005.7 | grant   1013.1 | key at subscriber   2044.0 | gas 151155+2182894
+[d200] V4 rep  24: req    950.9 ms | seen by AA    954.8 | grant    996.2 | key at subscriber   1962.1 | gas 102742+65219
+[d200] V3 rep  25: req    993.5 ms | seen by AA   1004.0 | grant    987.9 | key at subscriber   2009.8 | gas 151155+2182894
+[d200] V4 rep  25: req   1978.6 ms | seen by AA   1981.8 | grant    987.9 | key at subscriber   2985.5 | gas 102742+65219
+[d200] V3 rep  26: req   1983.4 ms | seen by AA   2002.2 | grant   1007.8 | key at subscriber   3025.8 | gas 151155+2182894
+[d200] V4 rep  26: req    976.0 ms | seen by AA    980.6 | grant    990.6 | key at subscriber   1985.0 | gas 102742+65219
+[d200] V3 rep  27: req    996.6 ms | seen by AA   1009.0 | grant    996.0 | key at subscriber   2019.3 | gas 151155+2182894
+[d200] V4 rep  27: req    957.4 ms | seen by AA    961.1 | grant   1992.2 | key at subscriber   2970.6 | gas 102742+65219
+[d200] V3 rep  28: req   2006.7 ms | seen by AA   2016.4 | grant   2000.2 | key at subscriber   4045.1 | gas 151155+2182894
+[d200] V4 rep  28: req    963.2 ms | seen by AA    970.2 | grant   1974.9 | key at subscriber   2962.9 | gas 102742+65219
+[d200] V3 rep  29: req    980.4 ms | seen by AA    991.5 | grant   1019.6 | key at subscriber   2031.1 | gas 151155+2182894
+[d200] V4 rep  29: req    955.1 ms | seen by AA    961.1 | grant   1987.4 | key at subscriber   2967.2 | gas 102742+65219
+[d200] V3 rep  30: req    991.3 ms | seen by AA   1007.5 | grant   1988.5 | key at subscriber   3013.0 | gas 151155+2182894
+[d200] V4 rep  30: req    981.6 ms | seen by AA    989.0 | grant    986.4 | key at subscriber   1987.9 | gas 102742+65219
+[done] /home/fiorezewesley/Documentos/nova-stack-dez26/sbrc2027/consortium/results/latency_d200_20261221_001556.csv
+================================================================ delay 300 ms
+[netem] one-way delay 300 ms between validators
+[netem] avg RTT manufacturer->vendor validator: 600.364 ms
+[netem] avg RTT manufacturer->host (RPC path):   0.128 ms
+[netem] expected validator RTT ~600 ms -> OK
+[deploy] chain 1338; V3 owner = AA account; V4 consortium admin = manufacturer
+[deploy] V3 at 0x4C3C29f30B69172Cc668A459e00e5880803e5b80, V4 at 0x2F8f35e246b18d07112169a37C4efe6BE0f81126; bootstrap done
+[d300] V3 rep  -1: req    992.6 ms | seen by AA   1009.6 | grant   1960.8 | key at subscriber   2983.8 | gas 168255+2182894
+[d300] V4 rep  -1: req   1989.7 ms | seen by AA   1995.9 | grant   1981.8 | key at subscriber   3989.7 | gas 119842+65219
+[d300] V3 rep   0: req   1991.2 ms | seen by AA   1998.6 | grant   2017.5 | key at subscriber   4039.7 | gas 151155+2182894
+[d300] V4 rep   0: req   1951.1 ms | seen by AA   1956.1 | grant   2016.2 | key at subscriber   3990.8 | gas 102742+65219
+[d300] V3 rep   1: req   1965.5 ms | seen by AA   1978.3 | grant   2011.5 | key at subscriber   4009.2 | gas 151155+2182894
+[d300] V4 rep   1: req   1974.0 ms | seen by AA   1980.3 | grant   1972.0 | key at subscriber   3966.9 | gas 102742+65219
+[d300] V3 rep   2: req   2005.3 ms | seen by AA   2017.0 | grant   1973.5 | key at subscriber   4005.4 | gas 151155+2182894
+[d300] V4 rep   2: req   1981.1 ms | seen by AA   1985.6 | grant   1996.1 | key at subscriber   3992.7 | gas 102742+65219
+[d300] V3 rep   3: req   2002.6 ms | seen by AA   2014.8 | grant   1980.1 | key at subscriber   4011.5 | gas 151155+2182894
+[d300] V4 rep   3: req   1999.7 ms | seen by AA   2005.6 | grant   1986.8 | key at subscriber   4005.7 | gas 102742+65219
+[d300] V3 rep   4: req   1985.1 ms | seen by AA   1999.5 | grant   1984.7 | key at subscriber   4003.4 | gas 151155+2182894
+[d300] V4 rep   4: req   1977.3 ms | seen by AA   1983.7 | grant   1993.1 | key at subscriber   3986.9 | gas 102742+65219
+[d300] V3 rep   5: req   1996.4 ms | seen by AA   2010.1 | grant   1975.6 | key at subscriber   3999.0 | gas 151155+2182894
+[d300] V4 rep   5: req   1990.8 ms | seen by AA   1997.2 | grant   1983.1 | key at subscriber   3989.4 | gas 102742+65219
+[d300] V3 rep   6: req   2016.2 ms | seen by AA   2027.8 | grant   1986.2 | key at subscriber   4035.0 | gas 151155+2182894
+[d300] V4 rep   6: req   1975.1 ms | seen by AA   1982.4 | grant   1979.2 | key at subscriber   3974.9 | gas 102742+65219
+[d300] V3 rep   7: req   1973.3 ms | seen by AA   1988.4 | grant   2016.7 | key at subscriber   4020.1 | gas 151155+2182894
+[d300] V4 rep   7: req   1985.6 ms | seen by AA   1993.0 | grant   1992.5 | key at subscriber   4003.7 | gas 102742+65219
+[d300] V3 rep   8: req   1962.6 ms | seen by AA   1976.2 | grant   2002.6 | key at subscriber   4001.5 | gas 151155+2182894
+[d300] V4 rep   8: req   1972.2 ms | seen by AA   1976.8 | grant   2004.6 | key at subscriber   3997.4 | gas 102742+65219
+[d300] V3 rep   9: req   1966.2 ms | seen by AA   1983.6 | grant   2007.6 | key at subscriber   4013.5 | gas 151155+2182894
+[d300] V4 rep   9: req   1953.8 ms | seen by AA   1961.1 | grant   1990.4 | key at subscriber   3966.4 | gas 102742+65219
+[d300] V3 rep  10: req   1970.3 ms | seen by AA   1978.7 | grant   2013.3 | key at subscriber   4009.7 | gas 151155+2182894
+[d300] V4 rep  10: req   1972.3 ms | seen by AA   1980.2 | grant   2004.8 | key at subscriber   4001.7 | gas 102742+65219
+[d300] V3 rep  11: req   1988.5 ms | seen by AA   2002.1 | grant   1993.8 | key at subscriber   4020.2 | gas 151155+2182894
+[d300] V4 rep  11: req   1964.8 ms | seen by AA   1967.7 | grant   2000.4 | key at subscriber   3980.4 | gas 102742+65219
+[d300] V3 rep  12: req   1966.8 ms | seen by AA   1975.9 | grant   2009.0 | key at subscriber   4000.1 | gas 151155+2182894
+[d300] V4 rep  12: req   1986.4 ms | seen by AA   1993.2 | grant   1978.9 | key at subscriber   3985.4 | gas 102742+65219
+[d300] V3 rep  13: req   1995.9 ms | seen by AA   2012.9 | grant   1995.2 | key at subscriber   4033.7 | gas 151155+2182894
+[d300] V4 rep  13: req   1973.2 ms | seen by AA   1980.8 | grant   1990.0 | key at subscriber   3980.7 | gas 102742+65219
+[d300] V3 rep  14: req   1980.0 ms | seen by AA   1993.4 | grant   1999.8 | key at subscriber   4016.6 | gas 151155+2182894
+[d300] V4 rep  14: req   1973.0 ms | seen by AA   1980.2 | grant   1989.3 | key at subscriber   3985.7 | gas 102742+65219
+[d300] V3 rep  15: req   1966.0 ms | seen by AA   1980.5 | grant   2003.2 | key at subscriber   4001.0 | gas 151155+2182894
+[d300] V4 rep  15: req   1984.1 ms | seen by AA   1991.1 | grant   1970.4 | key at subscriber   3971.7 | gas 102742+65219
+[d300] V3 rep  16: req   2002.8 ms | seen by AA   2014.7 | grant   2004.8 | key at subscriber   4036.3 | gas 151155+2182894
+[d300] V4 rep  16: req   1986.0 ms | seen by AA   1992.5 | grant   1984.2 | key at subscriber   3993.9 | gas 102742+65219
+[d300] V3 rep  17: req   1962.1 ms | seen by AA   1970.7 | grant   2001.7 | key at subscriber   3989.8 | gas 151155+2182894
+[d300] V4 rep  17: req   1981.8 ms | seen by AA   1989.0 | grant   2005.5 | key at subscriber   4010.9 | gas 102742+65219
+[d300] V3 rep  18: req   1966.4 ms | seen by AA   1975.0 | grant   2016.3 | key at subscriber   4013.1 | gas 151155+2182894
+[d300] V4 rep  18: req   1962.7 ms | seen by AA   1968.7 | grant   1990.3 | key at subscriber   3974.8 | gas 102742+65219
+[d300] V3 rep  19: req   1994.5 ms | seen by AA   2011.4 | grant   1990.4 | key at subscriber   4026.4 | gas 151155+2182894
+[d300] V4 rep  19: req   1967.5 ms | seen by AA   1974.3 | grant   1975.8 | key at subscriber   3962.1 | gas 102742+65219
+[d300] V3 rep  20: req   1982.5 ms | seen by AA   1997.3 | grant   2009.1 | key at subscriber   4021.4 | gas 151155+2182894
+[d300] V4 rep  20: req   1973.6 ms | seen by AA   1981.7 | grant   1979.8 | key at subscriber   3979.6 | gas 102742+65219
+[d300] V3 rep  21: req   2000.5 ms | seen by AA   2014.6 | grant   1990.5 | key at subscriber   4026.8 | gas 151155+2182894
+[d300] V4 rep  21: req   1977.3 ms | seen by AA   1984.6 | grant   1974.2 | key at subscriber   3974.9 | gas 102742+65219
+[d300] V3 rep  22: req   1997.1 ms | seen by AA   2016.2 | grant   1988.4 | key at subscriber   4026.2 | gas 151155+2182894
+[d300] V4 rep  22: req   1959.5 ms | seen by AA   1967.2 | grant   1988.4 | key at subscriber   3965.3 | gas 102742+65219
+[d300] V3 rep  23: req   2013.4 ms | seen by AA   2028.0 | grant   1970.7 | key at subscriber   4015.4 | gas 151155+2182894
+[d300] V4 rep  23: req   2003.2 ms | seen by AA   2009.7 | grant   1967.7 | key at subscriber   3996.1 | gas 102742+65219
+[d300] V3 rep  24: req   1991.5 ms | seen by AA   2007.1 | grant   1988.3 | key at subscriber   4015.3 | gas 151155+2182894
+[d300] V4 rep  24: req   1976.9 ms | seen by AA   1984.2 | grant   2000.5 | key at subscriber   4002.7 | gas 102742+65219
+[d300] V3 rep  25: req   1981.5 ms | seen by AA   1996.7 | grant   1982.3 | key at subscriber   3991.7 | gas 151155+2182894
+[d300] V4 rep  25: req   1989.5 ms | seen by AA   1995.8 | grant   1976.8 | key at subscriber   3981.8 | gas 102742+65219
+[d300] V3 rep  26: req   1995.4 ms | seen by AA   2009.1 | grant   1988.0 | key at subscriber   4010.4 | gas 151155+2182894
+[d300] V4 rep  26: req   1993.9 ms | seen by AA   2000.0 | grant   1975.6 | key at subscriber   3986.6 | gas 102742+65219
+[d300] V3 rep  27: req   1983.7 ms | seen by AA   1993.4 | grant   2027.3 | key at subscriber   4037.8 | gas 151155+2182894
+[d300] V4 rep  27: req   1954.2 ms | seen by AA   1961.1 | grant   1993.0 | key at subscriber   3969.8 | gas 102742+65219
+[d300] V3 rep  28: req   1977.0 ms | seen by AA   1990.6 | grant   2016.3 | key at subscriber   4021.6 | gas 151155+2182894
+[d300] V4 rep  28: req   1962.5 ms | seen by AA   1971.1 | grant   1997.8 | key at subscriber   3978.5 | gas 102742+65219
+[d300] V3 rep  29: req   1998.5 ms | seen by AA   2013.7 | grant   1998.6 | key at subscriber   4035.8 | gas 151155+2182894
+[d300] V4 rep  29: req   1959.8 ms | seen by AA   1965.3 | grant   1980.2 | key at subscriber   3960.8 | gas 102742+65219
+[d300] V3 rep  30: req   1994.3 ms | seen by AA   2002.7 | grant   2003.2 | key at subscriber   4023.0 | gas 151155+2182894
+[d300] V4 rep  30: req   1956.6 ms | seen by AA   1960.6 | grant   1997.6 | key at subscriber   3975.6 | gas 102742+65219
+[done] /home/fiorezewesley/Documentos/nova-stack-dez26/sbrc2027/consortium/results/latency_d300_20261221_001928.csv
+[done] results in /home/fiorezewesley/Documentos/nova-stack-dez26/sbrc2027/consortium/results

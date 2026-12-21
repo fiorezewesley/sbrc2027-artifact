@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it as below."
+title: "Artifact: A Blockchain-Enabled Attribute-Based Architecture for Governed Cross-Organizational IIoT Data Sharing"
+type: software
+authors:
+  - family-names: Costa
+    given-names: Wesley N. F.
+    affiliation: "Universidade Federal de São Paulo (UNIFESP)"
+  - family-names: Conceição
+    given-names: Arlindo F.
+    affiliation: "Universidade Federal de São Paulo (UNIFESP)"
+  - family-names: Rocha
+    given-names: Vladimir
+    affiliation: "Universidade Federal do ABC (UFABC)"
+repository-code: "https://github.com/fiorezewesley/sbrc2027-artifact"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - IIoT
+  - attribute-based encryption
+  - CP-ABE
+  - Hyperledger Besu
+  - QBFT
+  - MQTT

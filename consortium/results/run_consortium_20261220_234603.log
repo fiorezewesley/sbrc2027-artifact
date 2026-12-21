@@ -1,0 +1,78 @@
+[info] delays: 0 20 50 100 ms | reps: 30 | settle: 15s
+================================================================ delay 0 ms
+[netem] building helper image sbrc-netem:1 (alpine + iproute2)
+[netem] cleared
+[netem] avg RTT manufacturer->vendor validator: 0.106 ms
+[netem] avg RTT manufacturer->host (RPC path):   0.131 ms
+[deploy] chain 1338; V3 owner = AA account; V4 consortium admin = manufacturer
+[deploy] V3 at 0x63213c6A5D073A440319F834Aa1b3d6d189B383b, V4 at 0x6ce326A5bd30d6912DBa653d5B0bfaEe5BC458bA; bootstrap done
+[d0] V3 rep  -1: req   1981.1 ms | seen by AA   1997.0 | grant   2010.4 | key at subscriber   4045.8 | gas 168255+2182894
+[d0] V4 rep  -1: req   1964.3 ms | seen by AA   1986.4 | grant   1959.6 | key at subscriber   3973.4 | gas 119842+65219
+[d0] V3 rep   0: req   1965.2 ms | seen by AA   1975.0 | grant   2008.4 | key at subscriber   4006.1 | gas 151155+2182894
+[d0] V4 rep   0: req   1948.3 ms | seen by AA   1954.1 | grant   1996.0 | key at subscriber   3965.8 | gas 102742+65219
+[d0] V3 rep   1: req   1995.8 ms | seen by AA   2005.3 | grant   2003.1 | key at subscriber   4032.4 | gas 151155+2182894
+[d0] V4 rep   1: req   1953.8 ms | seen by AA   1958.5 | grant   1992.6 | key at subscriber   3967.5 | gas 102742+65219
+[d0] V3 rep   2: req   1986.5 ms | seen by AA   1997.5 | grant   2001.0 | key at subscriber   4022.4 | gas 151155+2182894
+[d0] V4 rep   2: req   1957.9 ms | seen by AA   1964.1 | grant   2001.3 | key at subscriber   3980.1 | gas 102742+65219
+[d0] V3 rep   3: req   1973.6 ms | seen by AA   1983.0 | grant   2018.5 | key at subscriber   4023.1 | gas 151155+2182894
+[d0] V4 rep   3: req   1956.0 ms | seen by AA   1960.7 | grant   1996.2 | key at subscriber   3970.4 | gas 102742+65219
+[d0] V3 rep   4: req   1986.7 ms | seen by AA   1994.8 | grant   2003.3 | key at subscriber   4021.4 | gas 151155+2182894
+[d0] V4 rep   4: req   1970.9 ms | seen by AA   1981.2 | grant   1977.0 | key at subscriber   3971.1 | gas 102742+65219
+[d0] V3 rep   5: req   2006.5 ms | seen by AA   2016.0 | grant   1987.4 | key at subscriber   4024.3 | gas 151155+2182894
+[d0] V4 rep   5: req   1981.9 ms | seen by AA   1986.0 | grant   1988.7 | key at subscriber   3987.9 | gas 102742+65219
+[d0] V3 rep   6: req   1982.7 ms | seen by AA   1992.2 | grant   2016.2 | key at subscriber   4036.0 | gas 151155+2182894
+[d0] V4 rep   6: req   1972.9 ms | seen by AA   1976.9 | grant   1970.2 | key at subscriber   3958.4 | gas 102742+65219
+[d0] V3 rep   7: req   1982.8 ms | seen by AA   1992.2 | grant   2001.3 | key at subscriber   4011.6 | gas 151155+2182894
+[d0] V4 rep   7: req   1977.1 ms | seen by AA   1981.5 | grant   2002.2 | key at subscriber   3998.5 | gas 102742+65219
+[d0] V3 rep   8: req   1979.8 ms | seen by AA   1989.0 | grant   1991.3 | key at subscriber   4003.0 | gas 151155+2182894
+[d0] V4 rep   8: req   1963.7 ms | seen by AA   1968.2 | grant   2002.2 | key at subscriber   3982.6 | gas 102742+65219
+[d0] V3 rep   9: req   2006.1 ms | seen by AA   2015.5 | grant   1999.3 | key at subscriber   4032.0 | gas 151155+2182894
+[d0] V4 rep   9: req   1953.7 ms | seen by AA   1958.4 | grant   1998.4 | key at subscriber   3968.9 | gas 102742+65219
+[d0] V3 rep  10: req   2000.3 ms | seen by AA   2010.1 | grant   2000.9 | key at subscriber   4028.2 | gas 151155+2182894
+[d0] V4 rep  10: req   1973.6 ms | seen by AA   1978.2 | grant   1978.5 | key at subscriber   3969.2 | gas 102742+65219
+[d0] V3 rep  11: req   1994.9 ms | seen by AA   2004.9 | grant   2013.7 | key at subscriber   4037.7 | gas 151155+2182894
+[d0] V4 rep  11: req   1965.0 ms | seen by AA   1969.5 | grant   1985.6 | key at subscriber   3968.5 | gas 102742+65219
+[d0] V3 rep  12: req   1988.7 ms | seen by AA   1998.5 | grant   2010.7 | key at subscriber   4032.2 | gas 151155+2182894
+[d0] V4 rep  12: req   1963.5 ms | seen by AA   1968.3 | grant   1985.7 | key at subscriber   3965.2 | gas 102742+65219
+[d0] V3 rep  13: req   1984.3 ms | seen by AA   1993.8 | grant   2005.1 | key at subscriber   4019.1 | gas 151155+2182894
+[d0] V4 rep  13: req   1980.9 ms | seen by AA   1985.4 | grant   1976.8 | key at subscriber   3972.2 | gas 102742+65219
+[d0] V3 rep  14: req   2023.3 ms | seen by AA   2034.7 | grant   1985.8 | key at subscriber   4036.6 | gas 151155+2182894
+[d0] V4 rep  14: req   1966.1 ms | seen by AA   1970.7 | grant   1995.8 | key at subscriber   3978.1 | gas 102742+65219
+[d0] V3 rep  15: req   1978.8 ms | seen by AA   1989.4 | grant   2014.7 | key at subscriber   4022.0 | gas 151155+2182894
+[d0] V4 rep  15: req   1953.8 ms | seen by AA   1958.2 | grant   2031.3 | key at subscriber   4001.6 | gas 102742+65219
+[d0] V3 rep  16: req   1963.5 ms | seen by AA   1973.6 | grant   2009.3 | key at subscriber   4000.6 | gas 151155+2182894
+[d0] V4 rep  16: req   1955.7 ms | seen by AA   1959.7 | grant   1988.9 | key at subscriber   3960.5 | gas 102742+65219
+[d0] V3 rep  17: req   2005.5 ms | seen by AA   2016.2 | grant   1990.1 | key at subscriber   4027.2 | gas 151155+2182894
+[d0] V4 rep  17: req   1970.7 ms | seen by AA   1974.7 | grant   2000.1 | key at subscriber   3987.9 | gas 102742+65219
+[d0] V3 rep  18: req   1978.8 ms | seen by AA   1989.3 | grant   1996.7 | key at subscriber   4005.2 | gas 151155+2182894
+[d0] V4 rep  18: req   1973.3 ms | seen by AA   1978.0 | grant   1995.8 | key at subscriber   3985.0 | gas 102742+65219
+[d0] V3 rep  19: req   2003.4 ms | seen by AA   2013.4 | grant   2002.9 | key at subscriber   4033.6 | gas 151155+2182894
+[d0] V4 rep  19: req   1963.5 ms | seen by AA   1968.0 | grant   1996.9 | key at subscriber   3975.3 | gas 102742+65219
+[d0] V3 rep  20: req   1983.3 ms | seen by AA   1993.9 | grant   1996.5 | key at subscriber   4009.2 | gas 151155+2182894
+[d0] V4 rep  20: req   1977.1 ms | seen by AA   1981.3 | grant   1997.3 | key at subscriber   3991.9 | gas 102742+65219
+[d0] V3 rep  21: req   1986.9 ms | seen by AA   1997.7 | grant   1998.7 | key at subscriber   4011.2 | gas 151155+2182894
+[d0] V4 rep  21: req   1963.5 ms | seen by AA   1967.9 | grant   1994.1 | key at subscriber   3974.6 | gas 102742+65219
+[d0] V3 rep  22: req   1993.3 ms | seen by AA   2003.1 | grant   2019.0 | key at subscriber   4038.8 | gas 151155+2182894
+[d0] V4 rep  22: req   1957.6 ms | seen by AA   1961.8 | grant   2008.0 | key at subscriber   3979.5 | gas 102742+65219
+[d0] V3 rep  23: req   1988.5 ms | seen by AA   1998.4 | grant   1995.8 | key at subscriber   4012.0 | gas 151155+2182894
+[d0] V4 rep  23: req   1980.0 ms | seen by AA   1985.2 | grant   1985.3 | key at subscriber   3986.5 | gas 102742+65219
+[d0] V3 rep  24: req   1971.9 ms | seen by AA   1982.4 | grant   2018.7 | key at subscriber   4019.0 | gas 151155+2182894
+[d0] V4 rep  24: req   1972.1 ms | seen by AA   1976.2 | grant   1997.5 | key at subscriber   3984.8 | gas 102742+65219
+[d0] V3 rep  25: req   1965.8 ms | seen by AA   1975.0 | grant   2007.3 | key at subscriber   3999.7 | gas 151155+2182894
+[d0] V4 rep  25: req   1988.4 ms | seen by AA   1991.9 | grant   1971.2 | key at subscriber   3975.1 | gas 102742+65219
+[d0] V3 rep  26: req   1992.5 ms | seen by AA   2002.0 | grant   2020.4 | key at subscriber   4040.7 | gas 151155+2182894
+[d0] V4 rep  26: req   1965.2 ms | seen by AA   1969.1 | grant   1996.6 | key at subscriber   3977.1 | gas 102742+65219
+[d0] V3 rep  27: req   1988.2 ms | seen by AA   1998.8 | grant   2001.0 | key at subscriber   4017.2 | gas 151155+2182894
+[d0] V4 rep  27: req   1968.1 ms | seen by AA   1971.9 | grant   2000.8 | key at subscriber   3983.7 | gas 102742+65219
+[d0] V3 rep  28: req   1972.4 ms | seen by AA   1981.5 | grant   2024.2 | key at subscriber   4024.0 | gas 151155+2182894
+[d0] V4 rep  28: req   1951.4 ms | seen by AA   1955.8 | grant   1987.0 | key at subscriber   3953.9 | gas 102742+65219
+[d0] V3 rep  29: req   2006.8 ms | seen by AA   2018.9 | grant   1995.1 | key at subscriber   4030.4 | gas 151155+2182894
+[d0] V4 rep  29: req   1972.0 ms | seen by AA   1976.0 | grant   1997.8 | key at subscriber   3985.3 | gas 102742+65219
+[d0] V3 rep  30: req   1991.7 ms | seen by AA   2001.1 | grant   2001.4 | key at subscriber   4019.0 | gas 151155+2182894
+[d0] V4 rep  30: req   1965.3 ms | seen by AA   1970.2 | grant   1984.7 | key at subscriber   3966.3 | gas 102742+65219
+[done] /home/fiorezewesley/Documentos/nova-stack-dez26/sbrc2027/consortium/results/latency_d0_20261220_234703.csv
+================================================================ delay 20 ms
+[netem] one-way delay 20 ms between validators
+[netem] avg RTT manufacturer->vendor validator: 40.375 ms
+[netem] avg RTT manufacturer->host (RPC path):   0.144 ms
+[netem] expected validator RTT ~40 ms -> OK

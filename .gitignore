@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+# Node
+node_modules/
+package-lock.json
+# generated consortium network (local test keys, genesis, compose)
+consortium/network/
+# OpenABE state copied out by bench/run_bench.sh (contains test keys)
+bench/results/state_backup_*/
+# quick smoke-test runs
+e2e/results_quick/

@@ -1,0 +1,6 @@
+{
+  "name": "sbrc-artifact-gas",
+  "private": true,
+  "description": "solc-js used to compile AccessGovernanceV4 (solc 0.8.35, evmVersion shanghai, optimizer off)",
+  "dependencies": { "solc": "0.8.35" }
+}
